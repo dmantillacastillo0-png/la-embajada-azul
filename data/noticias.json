@@ -1,40 +1,13 @@
 {
-  "actualizado": "2026-11-28T21:50:27.798483+00:00",
-  "total": 19,
-  "errores": [],
+  "actualizado": "2026-11-28T22:48:10.756505+00:00",
+  "total": 15,
+  "errores": [
+    {
+      "fuente": "ESPN Colombia",
+      "error": "ParseError: no element found: line 1, column 0"
+    }
+  ],
   "noticias": [
-    {
-      "titulo": "América denuncia acto de racismo contra Rosero",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17573368/racismo-no-puede-quedar-impune-america-medida-especial-caso-dany-rosero",
-      "resumen": "La Mechita se expresó en sus redes luego del episodio que tuvo lugar en El Campín de Bogotá.",
-      "fecha": "2026-11-28T20:16:14+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "La tabla de posiciones del Grupo B",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17522550/tabla-posiciones-grupo-b-cuadrangulares-liga-betplay-2026-ii-torneo-finalizacion",
-      "resumen": "El detalle de cómo van América de Cali, Deportivo Cali, Atlético Bucaramanga y Millonarios en la zona.",
-      "fecha": "2026-11-28T20:16:14+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "El líder Nacional visita a Santa Fe en una plaza que domina con ventaja desde 2017",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17568866/santa-fe-vs-nacional-fecha-3-liga-betplay-cuadrangulares-equipo-fecha-hora-y-tv-en-vivo",
-      "resumen": "Jugarán por la tercera fecha del Grupo A en el estadio El Campín.",
-      "fecha": "2026-11-28T19:23:56+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Liga BetPlay: América y Millonarios \"rechazan\" actos de racismo contra Dany Rosero",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17572722/millonarios-vs-america-actos-racismo-dany-rosero-comunicado-liga-betplay",
-      "resumen": "El partido tuvo tres expulsados y una situación que no pasó desapercibida en El Campín.",
-      "fecha": "2026-11-28T15:20:57+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
     {
       "titulo": "EMPATE POR LA FECHA 3 DE LOS CUADRANGULARES",
       "url": "https://millonarios.com.co/empate-por-la-fecha-3-de-los-cuadrangulares/",
@@ -132,6 +105,14 @@
       "club": false
     },
     {
+      "titulo": "¿Qué sanciones puede enfrentar el hincha de Millonarios que escupió a Dany Rosero, jugador del América de Cali, en un presunto acto de racismo?",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/que-sanciones-puede-enfrentar-el-hincha-de-millonarios-que-escupio-a-dany-rosero-jugador-del-america-de-cali-en-un-presunto-acto-de-racismo-3605231",
+      "resumen": "La legislación colombiana contempla penas de prisión, multas y restricciones para ingresar a escenarios deportivos.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
       "titulo": "Millonarios lanzó duro mensaje en contra de los 'actos de violencia' y racismo de los que fue víctima Dany Rosero, jugador del América",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-lanzo-duro-mensaje-en-contra-de-los-actos-de-violencia-y-racismo-de-los-que-fue-victima-dany-rosero-jugador-del-america-3605180",
       "resumen": "Un aficionado de Millonarios escupió al jugador e hizo gestos racistas cuando se dirigía al vestuario tras ser expulsado.",
@@ -143,14 +124,6 @@
       "titulo": "América exige fuertes medidas por caso de racismo contra Dany Rosero en El Campín: ‘No puede quedar impune’",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/america-exige-fuertes-medidas-por-caso-de-racismo-contra-dany-rosero-en-el-campin-no-puede-quedar-impune-3605178",
       "resumen": "El equipo escarlata cambió la imagen de sus redes sociales y pidió que el incidente tenga consecuencias.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "David González mostró su molestia tras el empate de América frente a Millonarios en Bogotá",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/david-gonzalez-mostro-su-molestia-tras-el-empate-de-america-frente-a-millonarios-en-bogota-3605157",
-      "resumen": "El entrenador escarlata defendió a Jean Fernandes y reconoció que las expulsiones le impidieron terminar satisfecho.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
