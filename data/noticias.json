@@ -1,40 +1,13 @@
 {
-  "actualizado": "2026-11-29T06:02:01.322006+00:00",
-  "total": 18,
-  "errores": [],
+  "actualizado": "2026-11-29T07:15:06.488812+00:00",
+  "total": 14,
+  "errores": [
+    {
+      "fuente": "ESPN Colombia",
+      "error": "ParseError: no element found: line 1, column 0"
+    }
+  ],
   "noticias": [
-    {
-      "titulo": "\"No estoy contento\": Lucas González tras el empate de Atl. Nacional vs. Santa Fe",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17576695/no-estoy-contento-lucas-gonzalez-tras-el-empate-de-nacional-vs-santa-fe",
-      "resumen": "Lucas González no quedó conforme con el empate ante Santa Fe en El Campín.",
-      "fecha": "2026-11-29T03:42:02+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "La tabla de posiciones del Grupo B",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17522550/tabla-posiciones-grupo-b-cuadrangulares-liga-betplay-2026-ii-torneo-finalizacion",
-      "resumen": "El detalle de cómo van América de Cali, Deportivo Cali, Atlético Bucaramanga y Millonarios en la zona.",
-      "fecha": "2026-11-29T03:14:51+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "\"El racismo no puede quedar impune\": América toma medida especial tras lo ocurrido con Rosero",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17573368/racismo-no-puede-quedar-impune-america-medida-especial-caso-dany-rosero",
-      "resumen": "La Mechita se expresó en sus redes luego del episodio que tuvo lugar en El Campín de Bogotá.",
-      "fecha": "2026-11-28T19:02:55+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Liga BetPlay: América y Millonarios \"rechazan\" actos de racismo contra Dany Rosero",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17572722/millonarios-vs-america-actos-racismo-dany-rosero-comunicado-liga-betplay",
-      "resumen": "El partido tuvo tres expulsados y una situación que no pasó desapercibida en El Campín.",
-      "fecha": "2026-11-28T15:20:57+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
     {
       "titulo": "EMPATE POR LA FECHA 3 DE LOS CUADRANGULARES",
       "url": "https://millonarios.com.co/empate-por-la-fecha-3-de-los-cuadrangulares/",
