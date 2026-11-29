@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T01:11:36.893662+00:00",
+  "actualizado": "2026-11-29T02:34:02.150114+00:00",
   "proximos": [
     {
       "id": "2630939",
@@ -12,8 +12,8 @@
       "liga": "Liga BetPlay",
       "jornada": "Fecha 4",
       "estado": "programado",
-      "espn_id": null,
-      "hora_confirmada": false,
+      "espn_id": "401936046",
+      "hora_confirmada": true,
       "fuente": {
         "nombre": "TheSportsDB",
         "url": "https://www.thesportsdb.com/event/2630939"
