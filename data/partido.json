@@ -1,24 +1,24 @@
 {
-  "id": "2630935",
-  "local": "Millonarios",
-  "visitante": "América de Cali",
-  "fecha": "2026-11-27",
-  "hora_local": "20:40",
+  "id": "2630939",
+  "local": "América de Cali",
+  "visitante": "Millonarios",
+  "fecha": "2026-12-01",
+  "hora_local": "20:30",
   "zona": "America/Bogota",
-  "hora_utc": "01:40",
-  "estadio": "Estadio El Campín",
+  "hora_utc": "01:30",
+  "estadio": "Estadio Olímpico Pascual Guerrero",
   "liga": "Liga BetPlay",
-  "jornada": "Fecha 3",
+  "jornada": "Fecha 4",
   "temporada": "2026-2027",
   "estado": "programado",
   "contexto": "Próximo partido de Millonarios en la Liga BetPlay. Horario y sede según TheSportsDB; pueden cambiar.",
   "fuentes": [
     {
       "nombre": "TheSportsDB",
-      "url": "https://www.thesportsdb.com/event/2630935"
+      "url": "https://www.thesportsdb.com/event/2630939"
     }
   ],
-  "espn_id": "401936054",
+  "espn_id": "401936046",
   "hora_confirmada": true,
-  "actualizado": "2026-11-28T23:45:35.319185+00:00"
+  "actualizado": "2026-11-29T01:11:36.076033+00:00"
 }

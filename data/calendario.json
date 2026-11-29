@@ -1,24 +1,6 @@
 {
-  "actualizado": "2026-11-28T23:45:35.739523+00:00",
+  "actualizado": "2026-11-29T01:11:36.893662+00:00",
   "proximos": [
-    {
-      "id": "2630935",
-      "fecha": "2026-11-28T01:40:00Z",
-      "fecha_local": "2026-11-27",
-      "hora_local": "20:40",
-      "local": "Millonarios",
-      "visitante": "América de Cali",
-      "estadio": "Estadio El Campín",
-      "liga": "Liga BetPlay",
-      "jornada": "Fecha 3",
-      "estado": "programado",
-      "espn_id": "401936054",
-      "hora_confirmada": true,
-      "fuente": {
-        "nombre": "TheSportsDB",
-        "url": "https://www.thesportsdb.com/event/2630935"
-      }
-    },
     {
       "id": "2630939",
       "fecha": "2026-12-02T01:30:00Z",
