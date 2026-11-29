@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-29T21:51:54.622129+00:00",
-  "total": 12,
+  "actualizado": "2026-11-29T22:51:46.510607+00:00",
+  "total": 13,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Dimayor denunciará ante la Fiscalía al hincha protagonista del acto de racismo en el juego Millonarios vs. América",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/dimayor-denunciara-ante-la-fiscalia-al-hincha-protagonista-del-acto-de-racismo-en-el-juego-millonarios-vs-america-3605387",
+      "resumen": "La entidad anunció que espera la identificación del fanático para comenzar el proceso.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
