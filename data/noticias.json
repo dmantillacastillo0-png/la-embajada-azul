@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-29T15:49:42.709824+00:00",
-  "total": 13,
+  "actualizado": "2026-11-29T16:52:31.058512+00:00",
+  "total": 12,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,14 +102,6 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Santa Fe sigue sin quitarse la paternidad de Nacional en El Campín: empató 1-1 en los cuadrangulares semifinales de la Liga BetPlay",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-sigue-sin-quitarse-la-paternidad-de-nacional-en-el-campin-empato-1-1-en-los-cuadrangulares-semifinales-de-la-liga-betplay-3605279",
-      "resumen": "Ya son nueve años y 12 partidos sin que el León pueda derrotar a los verdolagas en Bogotá.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
