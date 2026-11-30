@@ -1,13 +1,64 @@
 {
-  "actualizado": "2026-11-30T19:11:14.535613+00:00",
-  "total": 12,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "actualizado": "2026-11-30T20:22:21.060531+00:00",
+  "total": 18,
+  "errores": [],
   "noticias": [
+    {
+      "titulo": "GALERÍA DE NUESTRO ENCUENTRO FRENTE AL AMÉRICA",
+      "url": "https://millonarios.com.co/galeria-de-nuestro-encuentro-frente-al-america/",
+      "resumen": "La entrada GALERÍA DE NUESTRO ENCUENTRO FRENTE AL AMÉRICA se publicó primero en Millonarios FC .",
+      "fecha": "2026-11-30T17:35:53+00:00",
+      "fuente": "Millonarios FC",
+      "club": true
+    },
+    {
+      "titulo": "La tabla de posiciones del Grupo B",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17522550/tabla-posiciones-grupo-b-cuadrangulares-liga-betplay-2026-ii-torneo-finalizacion",
+      "resumen": "El detalle de cómo van América de Cali, Deportivo Cali, Atlético Bucaramanga y Millonarios en la zona.",
+      "fecha": "2026-11-30T17:29:47+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "América y Millonarios repiten en Cali tras un duelo caliente en Bogotá",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17581943/america-vs-millonarios-fecha-4-cuadrangulares-liga-betplay-liga-equipo-fecha-hora-y-tv-en-vivo",
+      "resumen": "Se enfrentarán por la cuarta fecha del Grupo B el martes 1 de diciembre 2026",
+      "fecha": "2026-11-30T17:22:09+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "\"No estoy contento\": Lucas González tras el empate de Atl. Nacional vs. Santa Fe",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17576695/no-estoy-contento-lucas-gonzalez-tras-el-empate-de-nacional-vs-santa-fe",
+      "resumen": "Lucas González no quedó conforme con el empate ante Santa Fe en El Campín.",
+      "fecha": "2026-11-29T16:48:25+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Alfredo Morelos explicó por qué James Rodríguez no pateó el penal en Nacional vs. Santa Fe",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17578326/morelos-explico-por-que-james-no-pateo-el-penal-vs-santa-fe",
+      "resumen": "Morelos anotó ante Santa Fe en El Campín.",
+      "fecha": "2026-11-29T16:48:23+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "\"El racismo no puede quedar impune\": América toma medida especial tras lo ocurrido con Rosero",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17573368/racismo-no-puede-quedar-impune-america-medida-especial-caso-dany-rosero",
+      "resumen": "La Mechita se expresó en sus redes luego del episodio que tuvo lugar en El Campín de Bogotá.",
+      "fecha": "2026-11-28T19:02:55+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Liga BetPlay: América y Millonarios \"rechazan\" actos de racismo contra Dany Rosero",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17572722/millonarios-vs-america-actos-racismo-dany-rosero-comunicado-liga-betplay",
+      "resumen": "El partido tuvo tres expulsados y una situación que no pasó desapercibida en El Campín.",
+      "fecha": "2026-11-28T15:20:57+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
     {
       "titulo": "EMPATE POR LA FECHA 3 DE LOS CUADRANGULARES",
       "url": "https://millonarios.com.co/empate-por-la-fecha-3-de-los-cuadrangulares/",
@@ -77,14 +128,6 @@
       "url": "https://millonarios.com.co/millonarios-inicio-los-cuadrangulares-visitante-a-cali/",
       "resumen": "Millonarios inició la fecha 1 visitando a Deportivo Cali por los cuadrangulares semifinales de la Liga 2026-II. En esta oportunidad el ‘Clásico Añejo’ finalizó con un igualdad 0-0, sumando entonces nuestro primer punto…",
       "fecha": "2026-11-21T11:14:00+00:00",
-      "fuente": "Millonarios FC",
-      "club": true
-    },
-    {
-      "titulo": "MFC SOSTENIBLE Y EL GAULA SE UNEN POR LA SEGURIDAD DE NUESTRO EQUIPO PROFESIONAL MASCULINO",
-      "url": "https://millonarios.com.co/mfc-sostenible-y-el-gaula-se-unen-por-la-seguridad-de-nuestro-equipo-profesional-masculino/",
-      "resumen": "MFC Sostenible en articulación con el GAULA del Ejército y el GAULA de la Policía, brindó un espacio de capacitación a nuestro Equipo Profesional Masculino para fortalecer la prevención de la extorsión y el secuestro.…",
-      "fecha": "2026-11-17T22:27:57+00:00",
       "fuente": "Millonarios FC",
       "club": true
     },
