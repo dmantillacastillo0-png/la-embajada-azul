@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-01T16:32:36.909173+00:00",
-  "revisadas": 12,
+  "actualizado": "2026-12-01T18:32:52.705082+00:00",
+  "revisadas": 17,
   "senales": [
     {
       "nombre": "Juan Guillermo Cuadrado",
@@ -12,6 +12,18 @@
     }
   ],
   "titulares": [
+    {
+      "titulo": "América: David González afronta un gran problema ante Millonarios",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17584428/america-vs-millonarios-david-gonzalez-lista-20-convocados-gran-problema-mediocampistas",
+      "fuente": "ESPN Colombia",
+      "fecha": "2026-12-01T16:09:49+00:00"
+    },
+    {
+      "titulo": "Seis bajas para el clásico: Dimayor confirmó las sanciones de América y Millonarios",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17584367/dimayor-sanciones-america-millonarios-seis-bajas-revancha",
+      "fuente": "ESPN Colombia",
+      "fecha": "2026-12-01T16:09:49+00:00"
+    },
     {
       "titulo": "ACTUALIDAD MÉDICA: MILLONARIOS FC",
       "url": "https://millonarios.com.co/actualidad-medica-millonarios-fc-3/",
