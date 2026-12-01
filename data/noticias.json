@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-30T23:59:21.417253+00:00",
-  "total": 13,
+  "actualizado": "2026-12-01T01:46:01.067529+00:00",
+  "total": 14,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Comité Disciplinario de la Dimayor publicó las primeras sanciones por lo ocurrido en Millonarios vs. América, pero no mencionó caso de racismo",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/comite-disciplinario-de-la-dimayor-publico-las-primeras-sanciones-por-lo-ocurrido-en-millonarios-vs-america-pero-no-menciono-caso-de-racismo-3605725",
+      "resumen": "El tribunal confirmó los castigos para los tres futbolistas expulsados en la tercera fecha de los cuadrangulares semifinales.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     },
     {
