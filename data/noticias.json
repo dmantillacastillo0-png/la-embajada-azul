@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-02T13:12:11.494899+00:00",
-  "total": 16,
+  "actualizado": "2026-12-02T15:50:31.496632+00:00",
+  "total": 14,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -8,6 +8,14 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "+3 PUNTOS IMPORTANTES: AMÉRICA VS. MILLONARIOS",
+      "url": "https://millonarios.com.co/3-puntos-importantes-america-vs-millonarios/",
+      "resumen": "América y Millonarios se enfrentaron en el Estadio Pascual Guerrero por la fecha 4 de los cuadrangulares semifinales. El compromiso finalizó 0-1 a favor de los ‘Embajadores’ tras un gol de Francisco Chaverra al minuto…",
+      "fecha": "2026-12-02T13:28:27+00:00",
+      "fuente": "Millonarios FC",
+      "club": true
+    },
     {
       "titulo": "GALERÍA DE NUESTRO ENCUENTRO FRENTE AL AMÉRICA",
       "url": "https://millonarios.com.co/galeria-de-nuestro-encuentro-frente-al-america/",
@@ -81,14 +89,6 @@
       "club": true
     },
     {
-      "titulo": "MILLONARIOS INICIÓ LOS CUADRANGULARES VISITANTE A CALI:",
-      "url": "https://millonarios.com.co/millonarios-inicio-los-cuadrangulares-visitante-a-cali/",
-      "resumen": "Millonarios inició la fecha 1 visitando a Deportivo Cali por los cuadrangulares semifinales de la Liga 2026-II. En esta oportunidad el ‘Clásico Añejo’ finalizó con un igualdad 0-0, sumando entonces nuestro primer punto…",
-      "fecha": "2026-11-21T11:14:00+00:00",
-      "fuente": "Millonarios FC",
-      "club": true
-    },
-    {
       "titulo": "¡Curioso homenaje! Estupiñán recibe el trofeo de goleador... con la camiseta de su exequipo",
       "url": "https://www.marca.com/futbol/colombia/2026/08/06/curioso-homenaje-estupinan-recibe-trofeo-goleador-camiseta-exequip-video.html",
       "resumen": "Andrey Estupiñán fue homenajeado como máximo goleador de la Liga BetPlay Dimayor tras firmar 13 tantos la pasada temporada. El delantero recibió el trofeo antes del partido entre Millonarios y Deportivo Pasto, posando…",
@@ -116,22 +116,6 @@
       "titulo": "Tabla de posiciones de la Liga BetPlay: Millonarios, nuevo líder del grupo B, también dio un salto gigante en la reclasificación",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/tabla-de-posiciones-de-la-liga-betplay-millonarios-nuevo-lider-del-grupo-b-tambien-dio-un-salto-gigante-en-la-reclasificacion-3606156",
       "resumen": "La cuarta fecha del grupo A se jugará este miércoles en Medellín y Manizales.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "Triunfazo de Millonarios en el Pascual Guerrero: superó al América y quedó como líder del cuadrangular B en la Liga BetPlay",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/triunfazo-de-millonarios-en-el-pascual-guerrero-supero-al-america-y-quedo-como-lider-del-cuadrangular-b-en-la-liga-betplay-3606151",
-      "resumen": "El equipo de Alberto Gamero dio una lección de carácter para treparse a la punta de su grupo.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "América vs. Millonarios, minuto a minuto: en juego, el primer lugar del cuadrangular B de las semifinales de la Liga BetPlay",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/america-vs-millonarios-minuto-a-minuto-en-juego-el-primer-lugar-del-cuadrangular-b-de-las-semifinales-de-la-liga-betplay-3606129",
-      "resumen": "El partido se disputa en el estadio Pascual Guerrero, de Cali.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
