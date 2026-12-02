@@ -1,13 +1,24 @@
 {
-  "actualizado": "2026-12-02T03:25:23.252146+00:00",
-  "total": 14,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "actualizado": "2026-12-02T05:46:20.462157+00:00",
+  "total": 18,
+  "errores": [],
   "noticias": [
+    {
+      "titulo": "La tabla de posiciones del Grupo B",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17522550/tabla-posiciones-grupo-b-cuadrangulares-liga-betplay-2026-ii-torneo-finalizacion",
+      "resumen": "El detalle de cómo van América de Cali, Deportivo Cali, Atlético Bucaramanga y Millonarios en la zona.",
+      "fecha": "2026-12-02T03:36:31+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios venció al América en el Pascual Guerrero y es líder del Grupo B",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17581943/america-vs-millonarios-fecha-4-cuadrangulares-liga-betplay-liga-equipo-fecha-hora-y-tv-en-vivo",
+      "resumen": "El equipo embajador consiguió una victoria clave y tomó ventaja en la lucha por llegar a la final.",
+      "fecha": "2026-12-02T03:34:31+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
     {
       "titulo": "GALERÍA DE NUESTRO ENCUENTRO FRENTE AL AMÉRICA",
       "url": "https://millonarios.com.co/galeria-de-nuestro-encuentro-frente-al-america/",
@@ -102,6 +113,22 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Tabla de posiciones de la Liga BetPlay: Millonarios, nuevo líder del grupo B, también dio un salto gigante en la reclasificación",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/tabla-de-posiciones-de-la-liga-betplay-millonarios-nuevo-lider-del-grupo-b-tambien-dio-un-salto-gigante-en-la-reclasificacion-3606156",
+      "resumen": "La cuarta fecha del grupo A se jugará este miércoles en Medellín y Manizales.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "Triunfazo de Millonarios en el Pascual Guerrero: superó al América y quedó como líder del cuadrangular B en la Liga BetPlay",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/triunfazo-de-millonarios-en-el-pascual-guerrero-supero-al-america-y-quedo-como-lider-del-cuadrangular-b-en-la-liga-betplay-3606151",
+      "resumen": "El equipo de Alberto Gamero dio una lección de carácter para treparse a la punta de su grupo.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     },
     {
