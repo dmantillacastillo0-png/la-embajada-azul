@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T10:58:57.031395+00:00",
+  "actualizado": "2026-12-02T13:12:11.494899+00:00",
   "total": 16,
   "errores": [
     {
@@ -105,6 +105,14 @@
       "club": false
     },
     {
+      "titulo": "David González reconoció que América se complicó en Liga y analizó posibilidades",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/david-gonzalez-reconocio-que-america-se-complico-en-liga-y-analizo-posibilidades-3606177",
+      "resumen": "El entrenador de los escarlatas dio a conocer que les quedó camino espinoso en cuadrangulares tras derrota ante Millonarios.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
       "titulo": "Tabla de posiciones de la Liga BetPlay: Millonarios, nuevo líder del grupo B, también dio un salto gigante en la reclasificación",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/tabla-de-posiciones-de-la-liga-betplay-millonarios-nuevo-lider-del-grupo-b-tambien-dio-un-salto-gigante-en-la-reclasificacion-3606156",
       "resumen": "La cuarta fecha del grupo A se jugará este miércoles en Medellín y Manizales.",
@@ -124,14 +132,6 @@
       "titulo": "América vs. Millonarios, minuto a minuto: en juego, el primer lugar del cuadrangular B de las semifinales de la Liga BetPlay",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/america-vs-millonarios-minuto-a-minuto-en-juego-el-primer-lugar-del-cuadrangular-b-de-las-semifinales-de-la-liga-betplay-3606129",
       "resumen": "El partido se disputa en el estadio Pascual Guerrero, de Cali.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "Millonarios anuncia que entregó información sobre el fanático que tuvo un acto racista contra Dany Rosero, pero no lo identificó",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-anuncia-que-entrego-informacion-sobre-el-fanatico-que-tuvo-un-acto-racista-contra-dany-rosero-pero-no-lo-identifico-3606031",
-      "resumen": "Los testimonios fueron entregados a la Comisión Distrital para la Seguridad, Comodidad y Convivencia en el Fútbol de Bogotá.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
