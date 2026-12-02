@@ -1,13 +1,48 @@
 {
-  "actualizado": "2026-12-01T22:44:46.194828+00:00",
-  "total": 13,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "actualizado": "2026-12-02T00:45:00.271647+00:00",
+  "total": 18,
+  "errores": [],
   "noticias": [
+    {
+      "titulo": "América vs. Millonarios: así está el historial de sus duelos en cuadrangulares en Cali",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17585262/america-millonarios-historial-cuadrangulares-pascual-guerrero",
+      "resumen": "América y Millonarios protagonizarán un nuevo capítulo de una rivalidad que ha tenido resultados equilibrados.",
+      "fecha": "2026-12-01T23:52:03+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "América: David González afronta un gran problema ante Millonarios",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17584428/america-vs-millonarios-david-gonzalez-lista-20-convocados-gran-problema-mediocampistas",
+      "resumen": "El entrenador David González quiere una victoria para quedar puntero.",
+      "fecha": "2026-12-01T23:52:03+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Seis bajas para el clásico: Dimayor confirmó las sanciones de América y Millonarios",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17584367/dimayor-sanciones-america-millonarios-seis-bajas-revancha",
+      "resumen": "La Dimayor oficializó las sanciones tras el empate sin goles en El Campín.",
+      "fecha": "2026-12-01T23:52:03+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios vs. América: Gamero convoca 20 jugadores con 2 grandes noticias",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17583652/millonarios-vs-america-gamero-convoca-20-jugadores-2-grandes-noticias-cuadrado-ruiz",
+      "resumen": "El equipo de Gamero marcha primero por diferencia de gol y necesita una victoria para acomodarse aún más arriba.",
+      "fecha": "2026-12-01T23:52:03+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "La tabla de posiciones del Grupo B",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17522550/tabla-posiciones-grupo-b-cuadrangulares-liga-betplay-2026-ii-torneo-finalizacion",
+      "resumen": "El detalle de cómo van América de Cali, Deportivo Cali, Atlético Bucaramanga y Millonarios en la zona.",
+      "fecha": "2026-12-01T23:47:23+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
     {
       "titulo": "GALERÍA DE NUESTRO ENCUENTRO FRENTE AL AMÉRICA",
       "url": "https://millonarios.com.co/galeria-de-nuestro-encuentro-frente-al-america/",
