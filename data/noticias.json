@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T15:50:31.496632+00:00",
+  "actualizado": "2026-12-02T17:56:43.601853+00:00",
   "total": 14,
   "errores": [
     {
@@ -8,6 +8,14 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "📸💙 GALERÍA: AMÉRICA VS. MILLONARIOS ¡VICTORIA!",
+      "url": "https://millonarios.com.co/galeria-america-vs-millonarios-victoria/",
+      "resumen": "La entrada 📸💙 GALERÍA: AMÉRICA VS. MILLONARIOS ¡VICTORIA! se publicó primero en Millonarios FC .",
+      "fecha": "2026-12-02T13:59:40+00:00",
+      "fuente": "Millonarios FC",
+      "club": true
+    },
     {
       "titulo": "+3 PUNTOS IMPORTANTES: AMÉRICA VS. MILLONARIOS",
       "url": "https://millonarios.com.co/3-puntos-importantes-america-vs-millonarios/",
@@ -81,14 +89,6 @@
       "club": true
     },
     {
-      "titulo": "⚽📸MIRA AQUÍ LAS POSTALES DEL PRIMER JUEGO DE CUADRANGULARES: VS. DEP. CALI",
-      "url": "https://millonarios.com.co/mira-aqui-las-postales-del-primer-juego-de-cuadrangulares/",
-      "resumen": "La entrada ⚽📸MIRA AQUÍ LAS POSTALES DEL PRIMER JUEGO DE CUADRANGULARES: VS. DEP. CALI se publicó primero en Millonarios FC .",
-      "fecha": "2026-11-21T14:39:22+00:00",
-      "fuente": "Millonarios FC",
-      "club": true
-    },
-    {
       "titulo": "¡Curioso homenaje! Estupiñán recibe el trofeo de goleador... con la camiseta de su exequipo",
       "url": "https://www.marca.com/futbol/colombia/2026/08/06/curioso-homenaje-estupinan-recibe-trofeo-goleador-camiseta-exequip-video.html",
       "resumen": "Andrey Estupiñán fue homenajeado como máximo goleador de la Liga BetPlay Dimayor tras firmar 13 tantos la pasada temporada. El delantero recibió el trofeo antes del partido entre Millonarios y Deportivo Pasto, posando…",
@@ -105,17 +105,17 @@
       "club": false
     },
     {
-      "titulo": "David González reconoció que América se complicó en Liga y analizó posibilidades",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/david-gonzalez-reconocio-que-america-se-complico-en-liga-y-analizo-posibilidades-3606177",
-      "resumen": "El entrenador de los escarlatas dio a conocer que les quedó camino espinoso en cuadrangulares tras derrota ante Millonarios.",
+      "titulo": "Juan Guillermo Cuadrado alimenta la ilusión en Millonarios tras la victoria contra América: 'Si nos la creemos'",
+      "url": "https://www.eltiempo.com/deportes/futbol-internacional/juan-guillermo-cuadrado-alimenta-la-ilusion-en-millonarios-tras-la-victoria-contra-america-si-nos-la-creemos-3606287",
+      "resumen": "El antioqueño, a sus 38 años, está ilusionado con la posibilidad de jugar una final.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
     },
     {
-      "titulo": "Tabla de posiciones de la Liga BetPlay: Millonarios, nuevo líder del grupo B, también dio un salto gigante en la reclasificación",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/tabla-de-posiciones-de-la-liga-betplay-millonarios-nuevo-lider-del-grupo-b-tambien-dio-un-salto-gigante-en-la-reclasificacion-3606156",
-      "resumen": "La cuarta fecha del grupo A se jugará este miércoles en Medellín y Manizales.",
+      "titulo": "David González reconoció que América se complicó en Liga y analizó posibilidades",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/david-gonzalez-reconocio-que-america-se-complico-en-liga-y-analizo-posibilidades-3606177",
+      "resumen": "El entrenador de los escarlatas dio a conocer que les quedó camino espinoso en cuadrangulares tras derrota ante Millonarios.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
