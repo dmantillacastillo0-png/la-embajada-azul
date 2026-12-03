@@ -1,24 +1,24 @@
 {
-  "id": "2630939",
-  "local": "América de Cali",
+  "id": "2634867",
+  "local": "Atlético Bucaramanga",
   "visitante": "Millonarios",
-  "fecha": "2026-12-01",
-  "hora_local": "20:30",
+  "fecha": "2026-12-05",
+  "hora_local": "16:00",
   "zona": "America/Bogota",
-  "hora_utc": "01:30",
-  "estadio": "Estadio Olímpico Pascual Guerrero",
+  "hora_utc": "21:00",
+  "estadio": "Estadio Américo Montanini",
   "liga": "Liga BetPlay",
-  "jornada": "Fecha 4",
+  "jornada": "Fecha 5",
   "temporada": "2026-2027",
   "estado": "programado",
   "contexto": "Próximo partido de Millonarios en la Liga BetPlay. Horario y sede según TheSportsDB; pueden cambiar.",
   "fuentes": [
     {
       "nombre": "TheSportsDB",
-      "url": "https://www.thesportsdb.com/event/2630939"
+      "url": "https://www.thesportsdb.com/event/2634867"
     }
   ],
-  "espn_id": "401936046",
+  "espn_id": "401937616",
   "hora_confirmada": true,
-  "actualizado": "2026-12-02T23:58:17.533860+00:00"
+  "actualizado": "2026-12-03T02:23:14.331656+00:00"
 }

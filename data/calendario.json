@@ -1,24 +1,6 @@
 {
-  "actualizado": "2026-12-02T23:58:18.329098+00:00",
+  "actualizado": "2026-12-03T02:23:15.242486+00:00",
   "proximos": [
-    {
-      "id": "2630939",
-      "fecha": "2026-12-02T01:30:00Z",
-      "fecha_local": "2026-12-01",
-      "hora_local": "20:30",
-      "local": "América de Cali",
-      "visitante": "Millonarios",
-      "estadio": "Estadio Olímpico Pascual Guerrero",
-      "liga": "Liga BetPlay",
-      "jornada": "Fecha 4",
-      "estado": "programado",
-      "espn_id": "401936046",
-      "hora_confirmada": true,
-      "fuente": {
-        "nombre": "TheSportsDB",
-        "url": "https://www.thesportsdb.com/event/2630939"
-      }
-    },
     {
       "id": "2634867",
       "fecha": "2026-12-05T21:00:00Z",
