@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T17:39:33.020991+00:00",
+  "actualizado": "2026-12-03T19:58:25.823615+00:00",
   "proximos": [
     {
       "id": "2634867",
@@ -17,6 +17,24 @@
       "fuente": {
         "nombre": "TheSportsDB",
         "url": "https://www.thesportsdb.com/event/2634867"
+      }
+    },
+    {
+      "id": "2635849",
+      "fecha": "2026-12-08T22:15:00Z",
+      "fecha_local": "2026-12-08",
+      "hora_local": "17:15",
+      "local": "Millonarios",
+      "visitante": "Deportivo Cali",
+      "estadio": "Estadio El Campín",
+      "liga": "Liga BetPlay",
+      "jornada": "Fecha 6",
+      "estado": "programado",
+      "espn_id": null,
+      "hora_confirmada": false,
+      "fuente": {
+        "nombre": "TheSportsDB",
+        "url": "https://www.thesportsdb.com/event/2635849"
       }
     }
   ],
