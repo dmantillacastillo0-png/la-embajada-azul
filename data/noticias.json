@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-03T12:55:13.682788+00:00",
-  "total": 12,
+  "actualizado": "2026-12-03T15:33:01.144975+00:00",
+  "total": 13,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Hincha de Millonarios que lanzó insultos racistas contra Dany Rosero fue sancionado de por vida y no podrá volver a entrar a El Campín",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/hincha-de-millonarios-que-lanzo-insultos-racistas-contra-dany-rosero-fue-sancionado-de-por-vida-y-no-podra-volver-a-entrar-a-el-campin-3606599",
+      "resumen": "La Secretaría de Gobierno de Bogotá tiene plenamente identificado al hombre, que no volverá a ingresar al estadio.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
