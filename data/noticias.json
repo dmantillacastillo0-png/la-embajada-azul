@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-04T22:31:40.357779+00:00",
-  "total": 13,
+  "actualizado": "2026-12-04T23:33:10.736510+00:00",
+  "total": 14,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios va por final de Liga ante Bucaramanga con novedades y sensibles bajas por lesión",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-va-por-final-de-liga-ante-bucaramanga-con-novedades-y-sensibles-bajas-por-lesion-3607173",
+      "resumen": "El club dio a conocer la situación médica de tres jugadores que no están disponibles para partido decisivo ante los leopardos.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     },
     {

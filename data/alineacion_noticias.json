@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-04T22:31:40.368901+00:00",
-  "revisadas": 13,
+  "actualizado": "2026-12-04T23:33:10.748700+00:00",
+  "revisadas": 14,
   "senales": [
     {
       "nombre": "Juan Guillermo Cuadrado",
@@ -17,6 +17,12 @@
       "url": "https://millonarios.com.co/actualidad-medica-millonarios-fc-3/",
       "fuente": "Millonarios FC",
       "fecha": "2026-11-23T20:04:06+00:00"
+    },
+    {
+      "titulo": "Millonarios va por final de Liga ante Bucaramanga con novedades y sensibles bajas por lesión",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-va-por-final-de-liga-ante-bucaramanga-con-novedades-y-sensibles-bajas-por-lesion-3607173",
+      "fuente": "El Tiempo · Deportes",
+      "fecha": null
     }
   ]
 }
