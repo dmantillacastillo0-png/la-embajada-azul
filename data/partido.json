@@ -3,9 +3,9 @@
   "local": "Atlético Bucaramanga",
   "visitante": "Millonarios",
   "fecha": "2026-12-05",
-  "hora_local": "16:00",
+  "hora_local": "19:15",
   "zona": "America/Bogota",
-  "hora_utc": "21:00",
+  "hora_utc": "00:15",
   "estadio": "Estadio Américo Montanini",
   "liga": "Liga BetPlay",
   "jornada": "Fecha 5",
@@ -20,5 +20,5 @@
   ],
   "espn_id": "401937616",
   "hora_confirmada": true,
-  "actualizado": "2026-12-04T23:33:11.058242+00:00"
+  "actualizado": "2026-12-05T00:35:49.595023+00:00"
 }
