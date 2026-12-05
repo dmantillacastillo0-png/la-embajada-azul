@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-05T00:35:48.973975+00:00",
-  "total": 14,
+  "actualizado": "2026-12-05T02:10:25.313095+00:00",
+  "total": 15,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Dimayor presentó denuncia contra el hincha de Millonarios que cometió actos racistas contra Dany Rosero",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/dimayor-presento-denuncia-contra-el-hincha-de-millonarios-que-cometio-actos-racistas-contra-dany-rosero-3607204",
+      "resumen": "La acción legal fue instaurada ante la Fiscalía General de la Nación.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     },
     {
