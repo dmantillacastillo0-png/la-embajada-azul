@@ -1,23 +1,7 @@
 {
-  "actualizado": "2026-12-05T07:53:17.795721+00:00",
-  "revisadas": 24,
+  "actualizado": "2026-12-05T08:55:57.547276+00:00",
+  "revisadas": 16,
   "senales": [
-    {
-      "nombre": "Rodrigo Ureña",
-      "tipo": "Baja",
-      "detalle": "Millonarios sufre dura baja en cuadrangulares: Dimayor aplica inesperada sanción",
-      "fuente": "ESPN Colombia",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17602356/millonarios-sufre-dura-baja-cuadrangulares-rodrigo-contreras-inesperada-sancion-dimayor",
-      "fecha": "2026-12-05T01:14:22+00:00"
-    },
-    {
-      "nombre": "Rodrigo Contreras",
-      "tipo": "Baja",
-      "detalle": "Millonarios sufre dura baja en cuadrangulares: Dimayor aplica inesperada sanción",
-      "fuente": "ESPN Colombia",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17602356/millonarios-sufre-dura-baja-cuadrangulares-rodrigo-contreras-inesperada-sancion-dimayor",
-      "fecha": "2026-12-05T01:14:22+00:00"
-    },
     {
       "nombre": "Juan Guillermo Cuadrado",
       "tipo": "Duda",
@@ -29,24 +13,6 @@
   ],
   "titulares": [
     {
-      "titulo": "Gamero no piensa en el empate y habló de las bajas de Millonarios ante Bucaramanga",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17602696/gamero-no-piensa-en-el-empate-y-hablo-de-las-bajas-de-millonarios-ante-bucaramanga",
-      "fuente": "ESPN Colombia",
-      "fecha": "2026-12-05T01:14:22+00:00"
-    },
-    {
-      "titulo": "Millonarios sufre dura baja en cuadrangulares: Dimayor aplica inesperada sanción",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17602356/millonarios-sufre-dura-baja-cuadrangulares-rodrigo-contreras-inesperada-sancion-dimayor",
-      "fuente": "ESPN Colombia",
-      "fecha": "2026-12-05T01:14:22+00:00"
-    },
-    {
-      "titulo": "Millonarios: Gamero lamenta 3 lesiones y convoca 20 jugadores ante Bucaramanga",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17602479/bucaramanga-vs-millonarios-gamero-sufre-3-lesiones-convoca-20-jugadores-cuadrangulares",
-      "fuente": "ESPN Colombia",
-      "fecha": "2026-12-05T01:14:22+00:00"
-    },
-    {
       "titulo": "ACTUALIDAD MÉDICA: MILLONARIOS FC",
       "url": "https://millonarios.com.co/actualidad-medica-millonarios-fc-3/",
       "fuente": "Millonarios FC",
@@ -55,6 +21,12 @@
     {
       "titulo": "Millonarios va a Bucaramanga con bajas, pero con la ilusión de clasificar anticipadamente a la final de la Liga BetPlay 2026-II: hora y TV",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-va-a-bucaramanga-con-bajas-pero-con-la-ilusion-de-clasificar-anticipadamente-a-la-final-de-la-liga-betplay-2026-ii-hora-y-tv-3607221",
+      "fuente": "El Tiempo · Deportes",
+      "fecha": null
+    },
+    {
+      "titulo": "Millonarios va por final de Liga ante Bucaramanga con novedades y sensibles bajas por lesión",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-va-por-final-de-liga-ante-bucaramanga-con-novedades-y-sensibles-bajas-por-lesion-3607173",
       "fuente": "El Tiempo · Deportes",
       "fecha": null
     }

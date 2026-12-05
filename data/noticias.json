@@ -1,48 +1,13 @@
 {
-  "actualizado": "2026-12-05T07:53:17.782664+00:00",
-  "total": 24,
-  "errores": [],
+  "actualizado": "2026-12-05T08:55:57.533276+00:00",
+  "total": 16,
+  "errores": [
+    {
+      "fuente": "ESPN Colombia",
+      "error": "ParseError: no element found: line 1, column 0"
+    }
+  ],
   "noticias": [
-    {
-      "titulo": "Gamero no piensa en el empate y habló de las bajas de Millonarios ante Bucaramanga",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17602696/gamero-no-piensa-en-el-empate-y-hablo-de-las-bajas-de-millonarios-ante-bucaramanga",
-      "resumen": "Gamero comanda a un Millonarios que es líder del Grupo B de los cuadrangulares semifinales.",
-      "fecha": "2026-12-05T01:14:22+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Millonarios sufre dura baja en cuadrangulares: Dimayor aplica inesperada sanción",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17602356/millonarios-sufre-dura-baja-cuadrangulares-rodrigo-contreras-inesperada-sancion-dimayor",
-      "resumen": "El Embajador viene de ganar en casa de América y ahora visita a Bucaramanga con una ausencia clave.",
-      "fecha": "2026-12-05T01:14:22+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Millonarios: Gamero lamenta 3 lesiones y convoca 20 jugadores ante Bucaramanga",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17602479/bucaramanga-vs-millonarios-gamero-sufre-3-lesiones-convoca-20-jugadores-cuadrangulares",
-      "resumen": "El Embajador tiene 8 puntos y es líder del Grupo B.",
-      "fecha": "2026-12-05T01:14:22+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "La tabla de posiciones del Grupo B",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17522550/tabla-posiciones-grupo-b-cuadrangulares-liga-betplay-2026-ii-torneo-finalizacion",
-      "resumen": "El detalle de cómo van América de Cali, Deportivo Cali, Atlético Bucaramanga y Millonarios en la zona.",
-      "fecha": "2026-12-04T22:18:48+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "El Grupo B no da tregua, Millonarios, América y Bucaramanga sueñan con la final",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17594255/el-grupo-b-no-da-tregua-millonarios-america-bucaramanga-suenan-con-la-final",
-      "resumen": "Millonarios, América y Bucaramanga mantienen vivas sus posibilidades y prometen una definición emocionante en este cuadrangular.",
-      "fecha": "2026-12-04T12:47:17+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
     {
       "titulo": "📸💙 GALERÍA: AMÉRICA VS. MILLONARIOS ¡VICTORIA!",
       "url": "https://millonarios.com.co/galeria-america-vs-millonarios-victoria/",
@@ -58,30 +23,6 @@
       "fecha": "2026-12-02T13:28:27+00:00",
       "fuente": "Millonarios FC",
       "club": true
-    },
-    {
-      "titulo": "Alberto Gamero celebró la jerarquía del nuevo líder Millonarios",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17589544/alberto-gamero-celebro-la-jerarquia-el-nuevo-lider-millonarios",
-      "resumen": "Venció 1-0 al América por la cuarta jornada en el Pascual Guerrero.",
-      "fecha": "2026-12-02T12:58:26+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Millonarios venció al América en el Pascual Guerrero y es líder del Grupo B",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17581943/america-vs-millonarios-fecha-4-cuadrangulares-liga-betplay-liga-equipo-fecha-hora-y-tv-en-vivo",
-      "resumen": "El equipo embajador consiguió una victoria clave y tomó ventaja en la lucha por llegar a la final.",
-      "fecha": "2026-12-02T12:50:21+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "David González: \"No podemos agachar la cabeza, hay que seguir adelante\"",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17589493/david-gonzalez-america-no-agachar-cabeza-hay-que-seguir-adelante",
-      "resumen": "América perdió el liderato del Grupo B por la derrota ante Millonarios.",
-      "fecha": "2026-12-02T12:50:17+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
     },
     {
       "titulo": "GALERÍA DE NUESTRO ENCUENTRO FRENTE AL AMÉRICA",
