@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T01:53:55.056644+00:00",
+  "actualizado": "2026-12-06T02:55:39.350998+00:00",
   "proximos": [
     {
       "id": "2634867",
@@ -39,6 +39,18 @@
     }
   ],
   "recientes": [
+    {
+      "fecha": "2026-12-06T00:00Z",
+      "local": "Atlético Bucaramanga",
+      "visitante": "Millonarios",
+      "goles_local": 1,
+      "goles_visitante": 0,
+      "estado": "Final",
+      "fuente": {
+        "nombre": "ESPN",
+        "url": "https://www.espn.com.co/futbol/colombia/"
+      }
+    },
     {
       "fecha": "2026-12-02T01:30Z",
       "local": "América de Cali",
@@ -80,18 +92,6 @@
       "local": "Deportivo Cali",
       "visitante": "Millonarios",
       "goles_local": 0,
-      "goles_visitante": 0,
-      "estado": "Final",
-      "fuente": {
-        "nombre": "ESPN",
-        "url": "https://www.espn.com.co/futbol/colombia/"
-      }
-    },
-    {
-      "fecha": "2026-11-14T20:30Z",
-      "local": "Millonarios",
-      "visitante": "Alianza FC",
-      "goles_local": 2,
       "goles_visitante": 0,
       "estado": "Final",
       "fuente": {

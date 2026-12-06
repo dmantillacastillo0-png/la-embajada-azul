@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T01:53:53.520454+00:00",
-  "total": 13,
+  "actualizado": "2026-12-06T02:55:38.205122+00:00",
+  "total": 14,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios perdió en Bucaramanga y con ello, la oportunidad de clasificar anticipadamente a la final de la Liga BetPlay",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-perdio-en-bucaramanga-y-con-ello-la-oportunidad-de-clasificar-anticipadamente-a-la-final-de-la-liga-betplay-3607351",
+      "resumen": "Los azules esperan el final del partido en Palmaseca, suspendido por tormenta, para ver si siguen dependiendo de sí mismos.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     },
     {

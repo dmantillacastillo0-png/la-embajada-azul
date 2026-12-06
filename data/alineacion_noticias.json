@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T01:53:53.529264+00:00",
-  "revisadas": 13,
+  "actualizado": "2026-12-06T02:55:38.217551+00:00",
+  "revisadas": 14,
   "senales": [
     {
       "nombre": "Juan Guillermo Cuadrado",
@@ -17,6 +17,12 @@
       "url": "https://millonarios.com.co/actualidad-medica-millonarios-fc-3/",
       "fuente": "Millonarios FC",
       "fecha": "2026-11-23T20:04:06+00:00"
+    },
+    {
+      "titulo": "Millonarios perdió en Bucaramanga y con ello, la oportunidad de clasificar anticipadamente a la final de la Liga BetPlay",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-perdio-en-bucaramanga-y-con-ello-la-oportunidad-de-clasificar-anticipadamente-a-la-final-de-la-liga-betplay-3607351",
+      "fuente": "El Tiempo · Deportes",
+      "fecha": null
     }
   ]
 }
