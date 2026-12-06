@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T14:07:18.368455+00:00",
+  "actualizado": "2026-12-06T15:24:02.810932+00:00",
   "proximos": [
     {
       "id": "2634867",
@@ -30,8 +30,8 @@
       "liga": "Liga BetPlay",
       "jornada": "Fecha 6",
       "estado": "programado",
-      "espn_id": null,
-      "hora_confirmada": false,
+      "espn_id": "401937812",
+      "hora_confirmada": true,
       "fuente": {
         "nombre": "TheSportsDB",
         "url": "https://www.thesportsdb.com/event/2635849"
