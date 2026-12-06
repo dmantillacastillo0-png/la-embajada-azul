@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T11:53:14.554957+00:00",
-  "revisadas": 14,
+  "actualizado": "2026-12-06T13:00:14.069313+00:00",
+  "revisadas": 15,
   "senales": [
     {
       "nombre": "Juan Guillermo Cuadrado",
@@ -17,6 +17,12 @@
       "url": "https://millonarios.com.co/actualidad-medica-millonarios-fc-3/",
       "fuente": "Millonarios FC",
       "fecha": "2026-11-23T20:04:06+00:00"
+    },
+    {
+      "titulo": "Rafael Dudamel calificó de irrespetuoso dejarse ganar de Millonarios: 'No nos interesa quién se favorezca'",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/rafael-dudamel-califico-de-irrespetuoso-dejarse-ganar-de-millonarios-no-nos-interesa-quien-se-favorezca-3607382",
+      "fuente": "El Tiempo · Deportes",
+      "fecha": null
     }
   ]
 }
