@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T02:55:38.205122+00:00",
-  "total": 14,
+  "actualizado": "2026-12-06T04:00:08.176213+00:00",
+  "total": 15,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Alberto Gamero y el fantasma de los partidos clave en Millonarios: 'Este equipo no necesita ni psicólogo ni coach ni nada extra: está optimista'",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/alberto-gamero-y-el-fantasma-de-los-partidos-clave-en-millonarios-este-equipo-no-necesita-ni-psicologo-ni-coach-ni-nada-extra-esta-optimista-3607360",
+      "resumen": "El técnico azul, junto a Jorge Arias, analizó la derrota azul contra Atlético Bucaramanga.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     },
     {
