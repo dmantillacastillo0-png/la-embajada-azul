@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T17:24:58.028659+00:00",
+  "actualizado": "2026-12-06T18:22:05.042640+00:00",
   "total": 14,
   "errores": [
     {
@@ -8,6 +8,14 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "MILLONARIOS VISITÓ A BUCARAMANGA POR LA FECHA 5 DE LOS CUADRANGULARES",
+      "url": "https://millonarios.com.co/millonarios-visito-a-bucaramanga-por-la-fecha-5-de-los-cuadrangulares/",
+      "resumen": "Millonarios afrontó en el estadio Américo Montanini su compromiso frente a Atl. Bucaramanga, por la quinta jornada del Grupo B de los cuadrangulares de la Liga. Los Embajadores buscaron imponer su juego en territorio…",
+      "fecha": "2026-12-06T16:49:14+00:00",
+      "fuente": "Millonarios FC",
+      "club": true
+    },
     {
       "titulo": "📸💙 GALERÍA: AMÉRICA VS. MILLONARIOS ¡VICTORIA!",
       "url": "https://millonarios.com.co/galeria-america-vs-millonarios-victoria/",
@@ -77,14 +85,6 @@
       "url": "https://millonarios.com.co/actualidad-medica-millonarios-fc-3/",
       "resumen": "Millonarios FC informa sobre la actualidad médica de sus jugadores y los avances en sus respectivos procesos de recuperación. El jugador Juan Guillermo Cuadrado presenta una sobrecarga de los isquiotibiales de su pierna…",
       "fecha": "2026-11-23T20:04:06+00:00",
-      "fuente": "Millonarios FC",
-      "club": true
-    },
-    {
-      "titulo": "¡LA SUB-17 DIO EL PRIMER PASO EN LA FINAL DEL TORNEO NACIONAL!",
-      "url": "https://millonarios.com.co/la-sub-17-dio-el-primer-paso-en-la-final-del-torneo-nacional/",
-      "resumen": "Millonarios Sub-17 comenzó con pie derecho la gran final del Torneo Nacional frente a CD Estudiantil de Medellín. En casa y ante el respaldo de la Familia Azul, los Embajadores consiguieron una importante victoria 2-0,…",
-      "fecha": "2026-11-23T03:57:00+00:00",
       "fuente": "Millonarios FC",
       "club": true
     },
