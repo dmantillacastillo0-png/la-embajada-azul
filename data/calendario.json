@@ -1,24 +1,6 @@
 {
-  "actualizado": "2026-12-06T23:23:42.486323+00:00",
+  "actualizado": "2026-12-07T00:23:36.780992+00:00",
   "proximos": [
-    {
-      "id": "2634867",
-      "fecha": "2026-12-06T00:00:00Z",
-      "fecha_local": "2026-12-05",
-      "hora_local": "19:00",
-      "local": "Atlético Bucaramanga",
-      "visitante": "Millonarios",
-      "estadio": "Estadio Américo Montanini",
-      "liga": "Liga BetPlay",
-      "jornada": "Fecha 5",
-      "estado": "programado",
-      "espn_id": "401937616",
-      "hora_confirmada": true,
-      "fuente": {
-        "nombre": "TheSportsDB",
-        "url": "https://www.thesportsdb.com/event/2634867"
-      }
-    },
     {
       "id": "2635849",
       "fecha": "2026-12-09T01:15:00Z",
