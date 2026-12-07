@@ -1,13 +1,24 @@
 {
-  "actualizado": "2026-12-07T10:51:53.627816+00:00",
-  "total": 12,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "actualizado": "2026-12-07T12:03:50.565606+00:00",
+  "total": 17,
+  "errores": [],
   "noticias": [
+    {
+      "titulo": "La tabla de posiciones del Grupo B",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17522550/tabla-posiciones-grupo-b-cuadrangulares-liga-betplay-2026-ii-torneo-finalizacion",
+      "resumen": "El detalle de cómo van América de Cali, Deportivo Cali, Atlético Bucaramanga y Millonarios en la zona.",
+      "fecha": "2026-12-07T02:02:03+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Liga BetPlay: Las cuentas de Millonarios, América y Bucaramanga para ir a la final",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17607986/cuadrangulares-liga-betplay-grupo-b-cuentas-america-millonarios-bucaramanga",
+      "resumen": "La definición del Grupo B está ardiendo en el final.",
+      "fecha": "2026-12-06T22:01:05+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
     {
       "titulo": "MILLONARIOS VISITÓ A BUCARAMANGA POR LA FECHA 5 DE LOS CUADRANGULARES",
       "url": "https://millonarios.com.co/millonarios-visito-a-bucaramanga-por-la-fecha-5-de-los-cuadrangulares/",
@@ -31,6 +42,30 @@
       "fecha": "2026-12-02T13:28:27+00:00",
       "fuente": "Millonarios FC",
       "club": true
+    },
+    {
+      "titulo": "Alberto Gamero celebró la jerarquía del nuevo líder Millonarios",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17589544/alberto-gamero-celebro-la-jerarquia-el-nuevo-lider-millonarios",
+      "resumen": "Venció 1-0 al América por la cuarta jornada en el Pascual Guerrero.",
+      "fecha": "2026-12-02T12:58:26+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios venció al América en el Pascual Guerrero y es líder del Grupo B",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17581943/america-vs-millonarios-fecha-4-cuadrangulares-liga-betplay-liga-equipo-fecha-hora-y-tv-en-vivo",
+      "resumen": "El equipo embajador consiguió una victoria clave y tomó ventaja en la lucha por llegar a la final.",
+      "fecha": "2026-12-02T12:50:21+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "David González: \"No podemos agachar la cabeza, hay que seguir adelante\"",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17589493/david-gonzalez-america-no-agachar-cabeza-hay-que-seguir-adelante",
+      "resumen": "América perdió el liderato del Grupo B por la derrota ante Millonarios.",
+      "fecha": "2026-12-02T12:50:17+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
     },
     {
       "titulo": "GALERÍA DE NUESTRO ENCUENTRO FRENTE AL AMÉRICA",
