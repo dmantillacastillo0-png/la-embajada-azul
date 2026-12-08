@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T00:28:54.376595+00:00",
-  "revisadas": 13,
+  "actualizado": "2026-12-08T01:57:59.436604+00:00",
+  "revisadas": 15,
   "senales": [
     {
       "nombre": "Juan Guillermo Cuadrado",
@@ -17,6 +17,18 @@
       "url": "https://millonarios.com.co/actualidad-medica-millonarios-fc-3/",
       "fuente": "Millonarios FC",
       "fecha": "2026-11-23T20:04:06+00:00"
+    },
+    {
+      "titulo": "Millonarios tiene la final de la Liga BetPlay a 90 minutos: fecha, horario y canal de TV del decisivo partido contra el Deportivo Cali",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-tiene-la-final-de-la-liga-betplay-a-90-minutos-fecha-horario-y-canal-de-tv-del-decisivo-partido-contra-el-deportivo-cali-3607780",
+      "fuente": "El Tiempo · Deportes",
+      "fecha": null
+    },
+    {
+      "titulo": "Millonarios confirmó sus 23 convocados para enfrentar al Deportivo Cali y buscar la clasificación a la final de la Liga BetPlay",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-confirmo-sus-23-convocados-para-enfrentar-al-deportivo-cali-y-buscar-la-clasificacion-a-la-final-de-la-liga-betplay-3607811",
+      "fuente": "El Tiempo · Deportes",
+      "fecha": null
     }
   ]
 }

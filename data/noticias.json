@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T00:28:54.369740+00:00",
-  "total": 13,
+  "actualizado": "2026-12-08T01:57:59.426810+00:00",
+  "total": 15,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,22 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios tiene la final de la Liga BetPlay a 90 minutos: fecha, horario y canal de TV del decisivo partido contra el Deportivo Cali",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-tiene-la-final-de-la-liga-betplay-a-90-minutos-fecha-horario-y-canal-de-tv-del-decisivo-partido-contra-el-deportivo-cali-3607780",
+      "resumen": "El equipo de Alberto Gamero vuelve a llegar con la primera opción.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios confirmó sus 23 convocados para enfrentar al Deportivo Cali y buscar la clasificación a la final de la Liga BetPlay",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-confirmo-sus-23-convocados-para-enfrentar-al-deportivo-cali-y-buscar-la-clasificacion-a-la-final-de-la-liga-betplay-3607811",
+      "resumen": "El conjunto bogotano tendrá tres novedades importantes en su nómina para afrontar el último compromiso del Grupo B en El Campín.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     },
     {
