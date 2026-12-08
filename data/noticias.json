@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T01:57:59.426810+00:00",
-  "total": 15,
+  "actualizado": "2026-12-08T03:00:22.152200+00:00",
+  "total": 17,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,22 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Atlético Bucaramanga se llena de ilusión; América de Cali se aferra al ‘punto invisible’ para luchar: horario y canal de TV del choque de la Liga",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-se-llena-de-ilusion-america-de-cali-se-aferra-al-punto-invisible-para-luchar-horario-y-canal-de-tv-del-choque-de-la-liga-3607803",
+      "resumen": "La Mechita debe ganar y esperar que Millonarios no lo haga para jugar la final. El Leopardo debe golear para soñar.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "El Comité Disciplinario de la Dimayor fue implacable: anunció sanciones para jugadores de Millonarios, América, Bucaramanga y Medellín",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/el-comite-disciplinario-de-la-dimayor-fue-implacable-anuncio-sanciones-para-jugadores-de-millonarios-america-bucaramanga-y-medellin-3607823",
+      "resumen": "La resolución llegó antes de la fecha definitiva de los cuadrangulares semifinales de la Liga.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     },
     {
