@@ -1,48 +1,13 @@
 {
-  "actualizado": "2026-12-08T14:44:32.048358+00:00",
-  "total": 21,
-  "errores": [],
+  "actualizado": "2026-12-08T16:10:26.356718+00:00",
+  "total": 16,
+  "errores": [
+    {
+      "fuente": "ESPN Colombia",
+      "error": "ParseError: no element found: line 1, column 0"
+    }
+  ],
   "noticias": [
-    {
-      "titulo": "La tabla de posiciones del Grupo B",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17522550/tabla-posiciones-grupo-b-cuadrangulares-liga-betplay-2026-ii-torneo-finalizacion",
-      "resumen": "El detalle de cómo van América de Cali, Deportivo Cali, Atlético Bucaramanga y Millonarios en la zona.",
-      "fecha": "2026-12-08T12:40:52+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Liga BetPlay: Las cuentas de Millonarios, América y Bucaramanga para ir a la final",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17607986/cuadrangulares-liga-betplay-grupo-b-cuentas-america-millonarios-bucaramanga",
-      "resumen": "La definición del Grupo B está ardiendo en el final.",
-      "fecha": "2026-12-08T12:37:40+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Millonarios vs. Cali: Gamero recupera un jugador clave tras recibir gran noticia",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17614126/millonarios-vs-cali-alberto-gamero-recupera-contreras-gran-noticia-dimayor-sancion",
-      "resumen": "El Embajador necesita un triunfo para no depender de nadie en la recta final.",
-      "fecha": "2026-12-08T12:37:26+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Millonarios anunció su lista de 23 convocados ante Deportivo Cali",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17614234/millonarios-vs-deportivo-cali-alberto-gamero-lista-23-convocados-fecha-6-cuadrangulares",
-      "resumen": "El Embajador necesita un triunfo para no depender de nadie en la recta final.",
-      "fecha": "2026-12-08T12:37:26+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "La victoria de Millonarios ante el colero Cali en Bogotá lo dejará finalista",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17612837/millonarios-vs-deportivo-cali-fecha-6-cuadrangulares-liga-betplay-equipo-fecha-hora-y-tv-en-vivo",
-      "resumen": "El cierre del Grupo B será el martes 8 de diciembre en el estadio El Campín.",
-      "fecha": "2026-12-08T12:37:26+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
     {
       "titulo": "MILLONARIOS VISITÓ A BUCARAMANGA POR LA FECHA 5 DE LOS CUADRANGULARES",
       "url": "https://millonarios.com.co/millonarios-visito-a-bucaramanga-por-la-fecha-5-de-los-cuadrangulares/",
@@ -140,6 +105,22 @@
       "club": false
     },
     {
+      "titulo": "América vs Bucaramanga: ¿qué necesitan para avanzar a la final de la Liga BetPlay?",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/america-vs-bucaramanga-que-necesitan-para-avanzar-a-la-final-de-la-liga-betplay-3607860",
+      "resumen": "Se enfrentan este martes en el Pascual Guerrero, y miran de reojo lo que pase en El Campín.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios vs Cali: ¿cómo son las cuentas para la clasificación a la final?",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-vs-cali-como-son-las-cuentas-para-la-clasificacion-a-la-final-3607856",
+      "resumen": "Este martes, partido definitivo y de máxima expectativa en El Campín.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
       "titulo": "Atlético Bucaramanga se llena de ilusión; América de Cali se aferra al ‘punto invisible’ para luchar: horario y canal de TV del choque de la Liga",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-se-llena-de-ilusion-america-de-cali-se-aferra-al-punto-invisible-para-luchar-horario-y-canal-de-tv-del-choque-de-la-liga-3607803",
       "resumen": "La Mechita debe ganar y esperar que Millonarios no lo haga para jugar la final. El Leopardo debe golear para soñar.",
@@ -151,22 +132,6 @@
       "titulo": "El Comité Disciplinario de la Dimayor fue implacable: anunció sanciones para jugadores de Millonarios, América, Bucaramanga y Medellín",
       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/el-comite-disciplinario-de-la-dimayor-fue-implacable-anuncio-sanciones-para-jugadores-de-millonarios-america-bucaramanga-y-medellin-3607823",
       "resumen": "La resolución llegó antes de la fecha definitiva de los cuadrangulares semifinales de la Liga.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "Millonarios tiene la final de la Liga BetPlay a 90 minutos: fecha, horario y canal de TV del decisivo partido contra el Deportivo Cali",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-tiene-la-final-de-la-liga-betplay-a-90-minutos-fecha-horario-y-canal-de-tv-del-decisivo-partido-contra-el-deportivo-cali-3607780",
-      "resumen": "El equipo de Alberto Gamero vuelve a llegar con la primera opción.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "Millonarios confirmó sus 23 convocados para enfrentar al Deportivo Cali y buscar la clasificación a la final de la Liga BetPlay",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-confirmo-sus-23-convocados-para-enfrentar-al-deportivo-cali-y-buscar-la-clasificacion-a-la-final-de-la-liga-betplay-3607811",
-      "resumen": "El conjunto bogotano tendrá tres novedades importantes en su nómina para afrontar el último compromiso del Grupo B en El Campín.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
