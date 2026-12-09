@@ -1,22 +1,6 @@
 {
-  "actualizado": "2026-12-09T03:55:51.980484+00:00",
-  "revisadas": 16,
-  "senales": [
-    {
-      "nombre": "Juan Guillermo Cuadrado",
-      "tipo": "Duda",
-      "detalle": "ACTUALIDAD MÉDICA: MILLONARIOS FC",
-      "fuente": "Millonarios FC",
-      "url": "https://millonarios.com.co/actualidad-medica-millonarios-fc-3/",
-      "fecha": "2026-11-23T20:04:06+00:00"
-    }
-  ],
-  "titulares": [
-    {
-      "titulo": "ACTUALIDAD MÉDICA: MILLONARIOS FC",
-      "url": "https://millonarios.com.co/actualidad-medica-millonarios-fc-3/",
-      "fuente": "Millonarios FC",
-      "fecha": "2026-11-23T20:04:06+00:00"
-    }
-  ]
+  "actualizado": "2026-12-09T17:50:56.223758+00:00",
+  "revisadas": 15,
+  "senales": [],
+  "titulares": []
 }
