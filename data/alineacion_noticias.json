@@ -1,15 +1,7 @@
 {
-  "actualizado": "2026-12-08T18:29:41.989044+00:00",
-  "revisadas": 21,
+  "actualizado": "2026-12-09T03:55:51.980484+00:00",
+  "revisadas": 16,
   "senales": [
-    {
-      "nombre": "Rodrigo Contreras",
-      "tipo": "Duda",
-      "detalle": "Millonarios vs. Cali: Gamero recupera un jugador clave tras recibir gran noticia",
-      "fuente": "ESPN Colombia",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17614126/millonarios-vs-cali-alberto-gamero-recupera-contreras-gran-noticia-dimayor-sancion",
-      "fecha": "2026-12-08T14:39:31+00:00"
-    },
     {
       "nombre": "Juan Guillermo Cuadrado",
       "tipo": "Duda",
@@ -20,12 +12,6 @@
     }
   ],
   "titulares": [
-    {
-      "titulo": "Millonarios anunció su lista de 23 convocados ante Deportivo Cali",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17614234/millonarios-vs-deportivo-cali-alberto-gamero-lista-23-convocados-fecha-6-cuadrangulares",
-      "fuente": "ESPN Colombia",
-      "fecha": "2026-12-08T14:39:31+00:00"
-    },
     {
       "titulo": "ACTUALIDAD MÉDICA: MILLONARIOS FC",
       "url": "https://millonarios.com.co/actualidad-medica-millonarios-fc-3/",
