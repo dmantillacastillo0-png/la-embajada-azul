@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-10T07:33:34.277703+00:00",
-  "total": 13,
+  "actualizado": "2026-12-11T00:38:17.773008+00:00",
+  "total": 14,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -105,9 +105,17 @@
       "club": false
     },
     {
-      "titulo": "Las causas del fracaso y la nueva eliminación de Millonarios: sin final de Liga y sin torneo internacional",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/las-causas-del-fracaso-y-la-nueva-eliminacion-de-millonarios-sin-final-de-liga-y-sin-torneo-internacional-3608297",
-      "resumen": "Los azules no disputan un título desde el primer semestre de 2023.",
+      "titulo": "Juan Guillermo Cuadrado reaparece tras eliminación y deja mensaje que esclarece su futuro en Millonarios",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/juan-guillermo-cuadrado-reaparece-tras-eliminacion-y-deja-mensaje-que-esclarece-su-futuro-en-millonarios-3608497",
+      "resumen": "El jugador se pronunció en sus redes sociales luego del traspié del equipo azul.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "Santa Fe revela precios de la boletería para la gran final contra Atlético Bucaramanga en El Campín",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-revela-precios-de-la-boleteria-para-la-gran-final-contra-atletico-bucaramanga-en-el-campin-3608479",
+      "resumen": "El partido de ida se jugará en Bogotá este domingo.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
