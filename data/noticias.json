@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-11T00:38:17.773008+00:00",
-  "total": 14,
+  "actualizado": "2026-12-11T16:19:13.994409+00:00",
+  "total": 13,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -105,17 +105,9 @@
       "club": false
     },
     {
-      "titulo": "Juan Guillermo Cuadrado reaparece tras eliminación y deja mensaje que esclarece su futuro en Millonarios",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/juan-guillermo-cuadrado-reaparece-tras-eliminacion-y-deja-mensaje-que-esclarece-su-futuro-en-millonarios-3608497",
-      "resumen": "El jugador se pronunció en sus redes sociales luego del traspié del equipo azul.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "Santa Fe revela precios de la boletería para la gran final contra Atlético Bucaramanga en El Campín",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-revela-precios-de-la-boleteria-para-la-gran-final-contra-atletico-bucaramanga-en-el-campin-3608479",
-      "resumen": "El partido de ida se jugará en Bogotá este domingo.",
+      "titulo": "Santa Fe vs. Bucaramanga: la IA predice quién ganará el partido de ida de la final de la Liga BetPlay 2026-II que se jugará este domingo en Bogotá",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-vs-bucaramanga-la-inteligencia-artificial-predice-quien-sera-el-campeon-de-la-liga-betplay-2026-ii-3608614",
+      "resumen": "El partido de ida será el 13 de diciembre en El Campín y la vuelta el 16 en Américo Montanini.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
