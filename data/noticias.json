@@ -1,13 +1,40 @@
 {
-  "actualizado": "2026-12-11T16:19:13.994409+00:00",
-  "total": 13,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "actualizado": "2026-12-12T08:25:27.310339+00:00",
+  "total": 21,
+  "errores": [],
   "noticias": [
+    {
+      "titulo": "Santa Fe vs Bucaramanga abren en Bogotá la final de la Liga BetPlay 2026-2",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17623527/santa-fe-vs-bucaramanga-final-ida-liga-betplay-equipo-fecha-hora-y-tv-en-vivo",
+      "resumen": "El primer partido por el título será el domingo 13 de diciembre en El Campín.",
+      "fecha": "2026-12-11T18:16:48+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Juan Guillermo Cuadrado en Millonarios: ¿Quedó en deuda en su primer semestre como Embajador?",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17626424/juan-guillermo-cuadrado-su-campana-en-millonarios-2026",
+      "resumen": "La llegada de Cuadrado a Millonarios fue una de las grandes apuestas del FPC en 2026.",
+      "fecha": "2026-12-11T12:57:02+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "¡De nuevo final Rodallega! Redención con golazo de Santa Fe a DIM",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17623219/de-nuevo-final-rodallega-redencion-golazo-santa-fe-vs-medellin",
+      "resumen": "Cerró una contra en el final con un gol de media distancia en El Campín.",
+      "fecha": "2026-12-10T17:00:00+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Fagúndez las vivió todas: falló penal, hizo golazo y es finalista con Santa Fe",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17623008/fagundez-las-vivio-todas-fallo-penal-hizo-golazo-finalista-santa-fe",
+      "resumen": "El delantero uruguayo se repuso de un mal momento con un golazo en El Campín.",
+      "fecha": "2026-12-10T17:00:00+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
     {
       "titulo": "📸 MILLONARIOS VS. DEP. CALI: GALERÍA",
       "url": "https://millonarios.com.co/millonarios-vs-cali-galeria/",
@@ -15,6 +42,30 @@
       "fecha": "2026-12-09T15:43:35+00:00",
       "fuente": "Millonarios FC",
       "club": true
+    },
+    {
+      "titulo": "Gamero, tras la eliminación de Millonarios: \"Es un golpe duro\"",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17618837/gamero-tras-la-eliminacion-de-millonarios-es-un-golpe-duro",
+      "resumen": "El empate frente al Deportivo Cali condenó a los embajadores en Bogotá.",
+      "fecha": "2026-12-09T14:50:52+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios y un 2026 de frustraciones que cierra sin cupo internacional",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17619552/millonarios-2026-de-frustraciones-que-cierra-sin-cupo-internacional",
+      "resumen": "Terminó la temporada eliminado por Deportivo Cali en el estadio El Campín.",
+      "fecha": "2026-12-09T14:50:51+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios empató con Cali y quedó eliminado en El Campín",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17618675/millonarios-vs-deportivo-cali-liga-betplay",
+      "resumen": "Desperdició la localía en la última fecha y se quedó sin nada en el Grupo B.",
+      "fecha": "2026-12-09T14:50:13+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
     },
     {
       "titulo": "MILLONARIOS VS. DEP. CALI: FECHA 6 CUADRANGULARES",
@@ -105,9 +156,17 @@
       "club": false
     },
     {
-      "titulo": "Santa Fe vs. Bucaramanga: la IA predice quién ganará el partido de ida de la final de la Liga BetPlay 2026-II que se jugará este domingo en Bogotá",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-vs-bucaramanga-la-inteligencia-artificial-predice-quien-sera-el-campeon-de-la-liga-betplay-2026-ii-3608614",
-      "resumen": "El partido de ida será el 13 de diciembre en El Campín y la vuelta el 16 en Américo Montanini.",
+      "titulo": "Comenzó la poda en Millonarios: el club anunció las primeras salidas del plantel profesional",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/comenzo-la-poda-en-millonarios-el-club-anuncio-las-primeras-salidas-del-plantel-profesional-3608835",
+      "resumen": "El equipo se quedó sin final y sin competencia internacional para 2027.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "Los números de Mackalister Silva en 10 años con Millonarios, tras los rumores de su salida: ¿el adiós del último ídolo?",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/los-numeros-de-mackalister-silva-en-10-anos-con-millonarios-tras-los-rumores-de-su-salida-el-adios-del-ultimo-idolo-3608741",
+      "resumen": "La eliminación de Millonarios en la Liga BetPlay 2026 generaría una reestructuración que pondría fin a la era de su máximo referente contemporáneo.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
