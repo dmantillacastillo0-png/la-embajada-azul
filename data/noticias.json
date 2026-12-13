@@ -1,13 +1,24 @@
 {
-  "actualizado": "2026-12-13T00:30:30.646812+00:00",
-  "total": 13,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "actualizado": "2026-12-13T13:50:34.862634+00:00",
+  "total": 15,
+  "errores": [],
   "noticias": [
+    {
+      "titulo": "Santa Fe vs Bucaramanga abren en Bogotá la final de la Liga BetPlay 2026-2",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17623527/santa-fe-vs-bucaramanga-final-ida-liga-betplay-equipo-fecha-hora-y-tv-en-vivo",
+      "resumen": "El primer partido por el título será el domingo 13 de diciembre en El Campín.",
+      "fecha": "2026-12-11T18:16:48+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Juan Guillermo Cuadrado en Millonarios: ¿Quedó en deuda en su primer semestre como Embajador?",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17626424/juan-guillermo-cuadrado-su-campana-en-millonarios-2026",
+      "resumen": "La llegada de Cuadrado a Millonarios fue una de las grandes apuestas del FPC en 2026.",
+      "fecha": "2026-12-11T12:57:02+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
     {
       "titulo": "📸 MILLONARIOS VS. DEP. CALI: GALERÍA",
       "url": "https://millonarios.com.co/millonarios-vs-cali-galeria/",
@@ -105,9 +116,9 @@
       "club": false
     },
     {
-      "titulo": "Santa Fe vs. Bucaramanga: ellos son los árbitros confirmados para la final de ida de la Liga BetPlay en Bogotá",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-vs-bucaramanga-ellos-son-los-arbitros-confirmados-para-la-final-de-ida-de-la-liga-betplay-en-bogota-3608910",
-      "resumen": "La Comisión Arbitral de la FCF reveló la terna que estará en El Campín este domingo.",
+      "titulo": "Hugo Rodallega: 'Esta es una final totalmente diferente a la de 2024; no vamos a bajar los brazos'",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/hugo-rodallega-esta-es-una-final-totalmente-diferente-a-la-de-2024-no-vamos-a-bajar-los-brazos-3608977",
+      "resumen": "El referente de Santa Fe habló de la resiliencia del plantel en la previa de la ida ante Bucaramanga en El Campín y descartó la etiqueta de revancha.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
