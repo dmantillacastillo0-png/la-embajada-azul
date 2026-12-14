@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-13T13:50:34.862634+00:00",
-  "total": 15,
+  "actualizado": "2026-12-14T04:59:19.709192+00:00",
+  "total": 18,
   "errores": [],
   "noticias": [
     {
-      "titulo": "Santa Fe vs Bucaramanga abren en Bogotá la final de la Liga BetPlay 2026-2",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17623527/santa-fe-vs-bucaramanga-final-ida-liga-betplay-equipo-fecha-hora-y-tv-en-vivo",
-      "resumen": "El primer partido por el título será el domingo 13 de diciembre en El Campín.",
-      "fecha": "2026-12-11T18:16:48+00:00",
+      "titulo": "Bucaramanga ganó 2-0 a Santa Fe en Bogotá y está a un empate de su segundo título",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17638023/santa-fe-vs-bucaramanga-final-ida-liga-betplay-victoria-2-0-visitante",
+      "resumen": "La disputa por el título de torneo local comenzó en el estadio El Campín.",
+      "fecha": "2026-12-14T01:27:32+00:00",
       "fuente": "ESPN Colombia",
       "club": false
     },
@@ -116,9 +116,33 @@
       "club": false
     },
     {
-      "titulo": "Hugo Rodallega: 'Esta es una final totalmente diferente a la de 2024; no vamos a bajar los brazos'",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/hugo-rodallega-esta-es-una-final-totalmente-diferente-a-la-de-2024-no-vamos-a-bajar-los-brazos-3608977",
-      "resumen": "El referente de Santa Fe habló de la resiliencia del plantel en la previa de la ida ante Bucaramanga en El Campín y descartó la etiqueta de revancha.",
+      "titulo": "Pablo Repetto admitió el bajón de Santa Fe y prometió pelear la remontada en Bucaramanga",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/pablo-repetto-admitio-el-bajon-de-santa-fe-y-prometio-pelear-la-remontada-en-bucaramanga-3609109",
+      "resumen": "El técnico uruguayo reconoció fallas en el segundo tiempo tras caer 0-2 en El Campín, habló de ansiedad y aseguró que la serie sigue abierta.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "Santa Fe quedó moribundo en la final: Bucaramanga, su pesadilla, le ganó con autoridad en El Campín y acaricia la estrella",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-quedo-moribundo-en-la-final-bucaramanga-su-pesadilla-le-gano-con-autoridad-en-el-campin-y-acaricia-la-estrella-3609092",
+      "resumen": "El equipo cardenal se vio superado en la ida. Le queda apelar a la épica y a los milagros el miércoles en el partido definitivo.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "Video | Los goles con los que Atlético Bucaramanga le gana a Santa Fe en la final de la Liga BetPlay",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/video-los-goles-con-los-que-atletico-bucaramanga-le-gana-a-santa-fe-en-la-final-de-la-liga-betplay-3609090",
+      "resumen": "El equipo de Pablo Peirano saca ventaja en El Campín, en el encuentro de ida de la definición de la estrella de diciembre.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "Santa Fe vs Bucaramanga: reviva duelo de ida de la final de Liga II, con Castro y Batalla letales",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-vs-bucaramanga-en-vivo-transmision-de-la-ida-de-la-final-de-liga-ii-minuto-a-minuto-3609072",
+      "resumen": "El estadio El Campín, pintado de rojo, recibe el duelo más parejo de los últimos años por la estrella de Navidad.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
