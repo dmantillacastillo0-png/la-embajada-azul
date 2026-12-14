@@ -1,23 +1,20 @@
 {
-  "actualizado": "2026-12-14T04:59:19.709192+00:00",
-  "total": 18,
-  "errores": [],
+  "actualizado": "2026-12-14T22:23:05.782571+00:00",
+  "total": 13,
+  "errores": [
+    {
+      "fuente": "ESPN Colombia",
+      "error": "ParseError: no element found: line 1, column 0"
+    }
+  ],
   "noticias": [
     {
-      "titulo": "Bucaramanga ganó 2-0 a Santa Fe en Bogotá y está a un empate de su segundo título",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17638023/santa-fe-vs-bucaramanga-final-ida-liga-betplay-victoria-2-0-visitante",
-      "resumen": "La disputa por el título de torneo local comenzó en el estadio El Campín.",
-      "fecha": "2026-12-14T01:27:32+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Juan Guillermo Cuadrado en Millonarios: ¿Quedó en deuda en su primer semestre como Embajador?",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17626424/juan-guillermo-cuadrado-su-campana-en-millonarios-2026",
-      "resumen": "La llegada de Cuadrado a Millonarios fue una de las grandes apuestas del FPC en 2026.",
-      "fecha": "2026-12-11T12:57:02+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
+      "titulo": "COMUNICADO OFICIAL: SALIDA JUGADORES",
+      "url": "https://millonarios.com.co/comunicado-oficial-salida-jugadores/",
+      "resumen": "Millonarios FC informa que Carlos Darwin Quintero, Leonai Souza, Santiago Giordana y Stiven Vega no continuarán haciendo parte de nuestra institución. El club agradece a los jugadores por su entrega, compromiso y…",
+      "fecha": "2026-12-12T01:22:00+00:00",
+      "fuente": "Millonarios FC",
+      "club": true
     },
     {
       "titulo": "📸 MILLONARIOS VS. DEP. CALI: GALERÍA",
@@ -92,14 +89,6 @@
       "club": true
     },
     {
-      "titulo": "📸⚽ GOLEADA EN CASA: REVISA LAS POSTALES DE LA FECHA 2 DE LOS CUADRANGULARES",
-      "url": "https://millonarios.com.co/goleada-en-casa-revisa-las-postales-de-la-fecha-2-de-los-cuadrangulares/",
-      "resumen": "Millonarios goleó 4-1 a Bucaramanga en la fecha 2 de los cuadrangulares semifinales 2026-II. Mira aquí las mejores postales de este triunfo. La entrada 📸⚽ GOLEADA EN CASA: REVISA LAS POSTALES DE LA FECHA 2 DE LOS…",
-      "fecha": "2026-11-25T17:49:40+00:00",
-      "fuente": "Millonarios FC",
-      "club": true
-    },
-    {
       "titulo": "¡Curioso homenaje! Estupiñán recibe el trofeo de goleador... con la camiseta de su exequipo",
       "url": "https://www.marca.com/futbol/colombia/2026/08/06/curioso-homenaje-estupinan-recibe-trofeo-goleador-camiseta-exequip-video.html",
       "resumen": "Andrey Estupiñán fue homenajeado como máximo goleador de la Liga BetPlay Dimayor tras firmar 13 tantos la pasada temporada. El delantero recibió el trofeo antes del partido entre Millonarios y Deportivo Pasto, posando…",
@@ -116,33 +105,9 @@
       "club": false
     },
     {
-      "titulo": "Pablo Repetto admitió el bajón de Santa Fe y prometió pelear la remontada en Bucaramanga",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/pablo-repetto-admitio-el-bajon-de-santa-fe-y-prometio-pelear-la-remontada-en-bucaramanga-3609109",
-      "resumen": "El técnico uruguayo reconoció fallas en el segundo tiempo tras caer 0-2 en El Campín, habló de ansiedad y aseguró que la serie sigue abierta.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "Santa Fe quedó moribundo en la final: Bucaramanga, su pesadilla, le ganó con autoridad en El Campín y acaricia la estrella",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-quedo-moribundo-en-la-final-bucaramanga-su-pesadilla-le-gano-con-autoridad-en-el-campin-y-acaricia-la-estrella-3609092",
-      "resumen": "El equipo cardenal se vio superado en la ida. Le queda apelar a la épica y a los milagros el miércoles en el partido definitivo.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "Video | Los goles con los que Atlético Bucaramanga le gana a Santa Fe en la final de la Liga BetPlay",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/video-los-goles-con-los-que-atletico-bucaramanga-le-gana-a-santa-fe-en-la-final-de-la-liga-betplay-3609090",
-      "resumen": "El equipo de Pablo Peirano saca ventaja en El Campín, en el encuentro de ida de la definición de la estrella de diciembre.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "Santa Fe vs Bucaramanga: reviva duelo de ida de la final de Liga II, con Castro y Batalla letales",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-vs-bucaramanga-en-vivo-transmision-de-la-ida-de-la-final-de-liga-ii-minuto-a-minuto-3609072",
-      "resumen": "El estadio El Campín, pintado de rojo, recibe el duelo más parejo de los últimos años por la estrella de Navidad.",
+      "titulo": "Millonarios estudiaría presentar oferta por Franco Cristaldo como fichaje para 2027: esto se sabe",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-estudiaria-presentar-oferta-por-franco-cristaldo-como-fichaje-para-2027-esto-se-sabe-3609317",
+      "resumen": "El equipo azul ya planifica lo que será la próxima temporada tras su descalabro reciente.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
