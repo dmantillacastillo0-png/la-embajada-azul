@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T22:23:05.782571+00:00",
-  "total": 13,
+  "actualizado": "2026-12-15T16:13:06.263928+00:00",
+  "total": 12,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,14 +102,6 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Millonarios estudiaría presentar oferta por Franco Cristaldo como fichaje para 2027: esto se sabe",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-estudiaria-presentar-oferta-por-franco-cristaldo-como-fichaje-para-2027-esto-se-sabe-3609317",
-      "resumen": "El equipo azul ya planifica lo que será la próxima temporada tras su descalabro reciente.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
