@@ -1,24 +1,13 @@
 {
-  "actualizado": "2026-12-16T18:53:30.734191+00:00",
-  "total": 14,
-  "errores": [],
+  "actualizado": "2026-12-17T00:53:50.031896+00:00",
+  "total": 12,
+  "errores": [
+    {
+      "fuente": "ESPN Colombia",
+      "error": "ParseError: no element found: line 1, column 0"
+    }
+  ],
   "noticias": [
-    {
-      "titulo": "Bucaramanga le ganó a Santa Fe en Bogotá",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17638023/santa-fe-vs-bucaramanga-final-ida-liga-betplay-victoria-2-0-visitante",
-      "resumen": "La disputa por el título de torneo local comenzó en el estadio El Campín.",
-      "fecha": "2026-12-16T18:03:06+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Daniel Torres y su dura crítica a la cancha de El Campín tras la derrota de Santa Fe",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17639110/daniel-torres-dura-critica-cancha-de-el-campin-tras-derrota-de-santa-fe",
-      "resumen": "El jugador de Santa Fe criticó el estado del terreno de juego del estadio capitalino, pero no se excusó en eso tras la derrota.",
-      "fecha": "2026-12-14T10:26:38+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
     {
       "titulo": "COMUNICADO OFICIAL: SALIDA JUGADORES",
       "url": "https://millonarios.com.co/comunicado-oficial-salida-jugadores/",
