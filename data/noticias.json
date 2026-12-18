@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T08:44:03.414662+00:00",
-  "total": 13,
+  "actualizado": "2026-12-18T15:42:48.248121+00:00",
+  "total": 12,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,14 +102,6 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Emerson Rivaldo, delantero de Santa Fe, lanzó indirecta a Millonarios tras celebrar la estrella: 'Me tocó cambiarme de bando para ser campeón'",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/emerson-rivaldo-delantero-de-santa-fe-lanzo-indirecta-a-millonarios-tras-celebrar-la-estrella-me-toco-cambiarme-de-bando-para-ser-campeon-3610202",
-      "resumen": "El atacante compartió micrófono con Omar Fernández durante los festejos, en un intercambio que no pasó inadvertido entre los aficionados.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
