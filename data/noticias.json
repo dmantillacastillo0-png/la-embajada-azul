@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T15:42:48.248121+00:00",
-  "total": 12,
+  "actualizado": "2026-12-18T20:28:33.112088+00:00",
+  "total": 14,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,22 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios en la Liga BetPlay 2026-II: el equipo que más centros lanzó, más falló y más faltas cometió",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/los-datos-de-millonarios-en-la-liga-betplay-2026-ii-el-equipo-que-mas-centros-lanzo-mas-fallo-y-mas-faltas-cometio-3610426",
+      "resumen": "Un repaso por los registros estadísticos del torneo dejó en evidencia las luces y sombras del conjunto 'Embajador'.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios se empieza a mover en el mercado: busca a Juan Pablo Patiño para el lateral izquerdo y ya habría oferta",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-se-empieza-a-mover-en-el-mercado-busca-a-juan-pablo-patino-para-el-lateral-izquerdo-y-ya-habria-oferta-3610408",
+      "resumen": "El cuadro bogotano ya habría entablado contactos con Nacional de Uruguay.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
