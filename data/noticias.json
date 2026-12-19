@@ -1,16 +1,13 @@
 {
-  "actualizado": "2026-12-18T23:52:31.075463+00:00",
+  "actualizado": "2026-12-19T04:58:31.302601+00:00",
   "total": 13,
-  "errores": [],
-  "noticias": [
+  "errores": [
     {
-      "titulo": "Millonarios pasa la escoba: anuncia 5 salidas tras quedarse sin finales en 2026",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17652759/millonarios-pasa-la-escoba-anuncia-salidas-tras-quedar-sin-finales-2026",
-      "resumen": "El Embajador se quedó sin final en el segundo semestre y deberá empezar de cero en 2027.",
-      "fecha": "2026-12-18T18:03:09+00:00",
       "fuente": "ESPN Colombia",
-      "club": false
-    },
+      "error": "ParseError: no element found: line 1, column 0"
+    }
+  ],
+  "noticias": [
     {
       "titulo": "COMUNICADO OFICIAL: SALIDA JUGADORES",
       "url": "https://millonarios.com.co/comunicado-oficial-salida-jugadores/",
@@ -105,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Rivaldo Rodríguez salió a pedir perdón a la hinchada de Millonarios tras su frase en la celebración en la estrella 11 de Santa Fe",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/rivaldo-rodriguez-salio-a-pedir-perdon-a-la-hinchada-de-millonarios-tras-su-frase-en-la-celebracion-en-la-estrella-11-de-santa-fe-3610558",
+      "resumen": "El exjugador azul había dicho que tuvo que cambiar de bando para salir campeón.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
