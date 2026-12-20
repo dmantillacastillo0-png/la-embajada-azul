@@ -1,13 +1,16 @@
 {
-  "actualizado": "2026-12-19T22:57:52.127467+00:00",
-  "total": 12,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "actualizado": "2026-12-20T01:50:54.695764+00:00",
+  "total": 13,
+  "errores": [],
   "noticias": [
+    {
+      "titulo": "Millonarios pasa la escoba y anuncia 5 salidas",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17652759/millonarios-pasa-la-escoba-anuncia-salidas-tras-quedar-sin-finales-2026",
+      "resumen": "El Embajador se quedó sin final en el segundo semestre y deberá empezar de cero en 2027.",
+      "fecha": "2026-12-19T22:23:13+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
     {
       "titulo": "COMUNICADO OFICIAL: SALIDA JUGADORES",
       "url": "https://millonarios.com.co/comunicado-oficial-salida-jugadores/",
