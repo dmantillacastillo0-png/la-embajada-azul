@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T07:50:41.266589+00:00",
+  "actualizado": "2026-12-21T17:51:04.937724+00:00",
   "total": 12,
   "errores": [
     {
@@ -8,6 +8,14 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "COMUNICADO OFICIAL: EQUIPO PROFESIONAL FEMENINO",
+      "url": "https://millonarios.com.co/comunicado-oficial-equipo-profesional-femenino-3/",
+      "resumen": "Millonarios FC informa que nuestro Equipo Femenino se encuentra en su periodo de vacaciones y regresará el próximo 7 de enero, fecha en la que retomará sus actividades y comenzará la preparación para los desafíos…",
+      "fecha": "2026-12-21T15:44:46+00:00",
+      "fuente": "Millonarios FC",
+      "club": true
+    },
     {
       "titulo": "COMUNICADO OFICIAL: SALIDA JUGADORES",
       "url": "https://millonarios.com.co/comunicado-oficial-salida-jugadores/",
@@ -77,14 +85,6 @@
       "url": "https://millonarios.com.co/comunicado-oficial-millonarios-fc-2/",
       "resumen": "Millonarios FC rechaza categóricamente los actos de violencia que se presentaron posterior a la expulsión del jugador del América de Cali, Dany Rosero, durante el encuentro disputado este viernes en el estadio El…",
       "fecha": "2026-11-28T07:25:00+00:00",
-      "fuente": "Millonarios FC",
-      "club": true
-    },
-    {
-      "titulo": "EL PRÓXIMO PASO COMIENZA EN LA CANCHA: PARTICIPA EN NUESTRAS VEEDURÍAS",
-      "url": "https://millonarios.com.co/el-proximo-paso-comienza-en-la-cancha-participa-en-nuestras-veedurias/",
-      "resumen": "Millonarios FC Fem abre las puertas a nuevos talentos con sus jornadas de veedurías, que se realizarán los días 1, 2 y 3 de diciembre, de 2:00 a 4:00 p. m., en Xcoli Cancha 10. La convocatoria está dirigida a jugadoras…",
-      "fecha": "2026-11-26T20:37:38+00:00",
       "fuente": "Millonarios FC",
       "club": true
     },
