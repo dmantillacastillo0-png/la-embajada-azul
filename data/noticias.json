@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-21T01:31:54.797107+00:00",
-  "total": 13,
+  "actualizado": "2026-12-21T07:50:41.266589+00:00",
+  "total": 12,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,14 +102,6 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Rodrigo Contreras reaparece tras eliminación de Millonarios y da pistas sobre su futuro: mensaje para la afición",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/rodrigo-contreras-reaparece-tras-eliminacion-de-millonarios-y-da-pistas-sobre-su-futuro-mensaje-para-la-aficion-3610781",
-      "resumen": "El atacante lamentó la difícil temporada del cuadro azul.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
