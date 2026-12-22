@@ -1,8 +1,21 @@
 {
-  "actualizado": "2026-12-22T14:56:15.096556+00:00",
-  "total": 12,
-  "errores": [],
+  "actualizado": "2026-12-22T20:48:29.816088+00:00",
+  "total": 13,
+  "errores": [
+    {
+      "fuente": "ESPN Colombia",
+      "error": "ParseError: no element found: line 1, column 0"
+    }
+  ],
   "noticias": [
+    {
+      "titulo": "¡GRACIAS, CAP1T4N!",
+      "url": "https://millonarios.com.co/gracias-cap1t4n/",
+      "resumen": "Es una historia que comenzó hace mucho tiempo. Innumerables momentos vividos en El Campín y en estadios nacionales e internacionales. Una historia llena de triunfo, liderazgo, pertenencia y amor por nuestros colores.…",
+      "fecha": "2026-12-22T17:31:15+00:00",
+      "fuente": "Millonarios FC",
+      "club": true
+    },
     {
       "titulo": "COMUNICADO OFICIAL: EQUIPO PROFESIONAL FEMENINO",
       "url": "https://millonarios.com.co/comunicado-oficial-equipo-profesional-femenino-3/",
@@ -76,14 +89,6 @@
       "club": true
     },
     {
-      "titulo": "COMUNICADO OFICIAL: MILLONARIOS FC",
-      "url": "https://millonarios.com.co/comunicado-oficial-millonarios-fc-2/",
-      "resumen": "Millonarios FC rechaza categóricamente los actos de violencia que se presentaron posterior a la expulsión del jugador del América de Cali, Dany Rosero, durante el encuentro disputado este viernes en el estadio El…",
-      "fecha": "2026-11-28T07:25:00+00:00",
-      "fuente": "Millonarios FC",
-      "club": true
-    },
-    {
       "titulo": "¡Curioso homenaje! Estupiñán recibe el trofeo de goleador... con la camiseta de su exequipo",
       "url": "https://www.marca.com/futbol/colombia/2026/08/06/curioso-homenaje-estupinan-recibe-trofeo-goleador-camiseta-exequip-video.html",
       "resumen": "Andrey Estupiñán fue homenajeado como máximo goleador de la Liga BetPlay Dimayor tras firmar 13 tantos la pasada temporada. El delantero recibió el trofeo antes del partido entre Millonarios y Deportivo Pasto, posando…",
@@ -97,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Mackalister Silva se despide de Millonarios: el club confirma que el capitán no va más con los embajadores y le agradece su entrega por la camiseta",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/mackalister-silva-se-despide-de-millonarios-el-club-confirma-que-el-capitan-no-va-mas-con-los-embajadores-y-le-agradece-su-entrega-por-la-camiseta-3611238",
+      "resumen": "El club compartió un video de despedida. Fin del ciclo de un referente de los embajadores.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
