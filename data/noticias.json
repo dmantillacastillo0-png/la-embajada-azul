@@ -1,12 +1,7 @@
 {
-  "actualizado": "2026-12-21T17:51:04.937724+00:00",
-  "total": 12,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "actualizado": "2026-12-22T00:26:11.887628+00:00",
+  "total": 13,
+  "errores": [],
   "noticias": [
     {
       "titulo": "COMUNICADO OFICIAL: EQUIPO PROFESIONAL FEMENINO",
@@ -102,6 +97,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Calendario de la Liga BetPlay 2027-I: duelo de campeones en la primera fecha, Santa Fe vs. Junior",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/calendario-de-la-liga-betplay-2027-i-duelo-de-campeones-en-la-primera-fecha-santa-fe-vs-junior-3611034",
+      "resumen": "El León estrenará su undécima estrella en El Campín contra el Tiburón, al que también enfrentará en la Superliga.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
