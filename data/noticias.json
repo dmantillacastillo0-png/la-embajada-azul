@@ -1,12 +1,7 @@
 {
-  "actualizado": "2026-12-22T06:59:57.629660+00:00",
+  "actualizado": "2026-12-22T14:56:15.096556+00:00",
   "total": 12,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "errores": [],
   "noticias": [
     {
       "titulo": "COMUNICADO OFICIAL: EQUIPO PROFESIONAL FEMENINO",
