@@ -1,13 +1,16 @@
 {
-  "actualizado": "2026-12-23T15:44:08.313072+00:00",
+  "actualizado": "2026-12-23T21:16:23.147419+00:00",
   "total": 14,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "errores": [],
   "noticias": [
+    {
+      "titulo": "Falcao se despidió de Mackalister Silva tras su salida de Millonarios con emotivo mensaje",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17669820/falcao-mensaje-despedida-mackalister-silva-millonarios",
+      "resumen": "El delantero colombiano reaccionó a la salida del mediocampista de Millonarios.",
+      "fecha": "2026-12-23T01:00:15+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
     {
       "titulo": "¡GRACIAS, CAP1T4N!",
       "url": "https://millonarios.com.co/gracias-cap1t4n/",
@@ -105,17 +108,9 @@
       "club": false
     },
     {
-      "titulo": "Millonarios y su calendario completo en fase de todos contra todos de Liga BetPlay 2027-I",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-y-su-calendario-completo-en-fase-de-todos-contra-todos-de-liga-betplay-2027-i-3611447",
-      "resumen": "Tras un 2026 sin títulos ni torneos internacionales, el equipo bogotano comenzará el certamen como visitante.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
-      "club": false
-    },
-    {
-      "titulo": "Las palabras de Falcao, Cuadrado y Llinás tras la despedida de Mackalister Silva de Millonarios",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/las-palabras-de-falcao-cuadrado-y-llinas-tras-la-despedida-de-mackalister-silva-de-millonarios-3611382",
-      "resumen": "El mediocampista bogotano recibió palabras de gratitud de compañeros, quienes recordaron su liderazgo y la relación construida en el vestuario.",
+      "titulo": "Mackalister Silva rompió el silencio y envió emotivo mensaje cargado de lágrimas tras su salida de Millonarios: 'Con el dolor de mi alma'",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/mackalister-silva-rompio-el-silencio-y-envio-emotivo-mensaje-cargado-de-lagrimas-tras-su-salida-de-millonarios-con-el-dolor-de-mi-alma-3611561",
+      "resumen": "El excapitán del barco azul, visiblemente afectado, se despidió del club de sus amores y de la afición.",
       "fecha": null,
       "fuente": "El Tiempo · Deportes",
       "club": false
