@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-23T07:48:24.413310+00:00",
-  "total": 13,
+  "actualizado": "2026-12-23T15:44:08.313072+00:00",
+  "total": 14,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios y su calendario completo en fase de todos contra todos de Liga BetPlay 2027-I",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-y-su-calendario-completo-en-fase-de-todos-contra-todos-de-liga-betplay-2027-i-3611447",
+      "resumen": "Tras un 2026 sin títulos ni torneos internacionales, el equipo bogotano comenzará el certamen como visitante.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     },
     {
