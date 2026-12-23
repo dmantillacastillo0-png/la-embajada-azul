@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-22T20:48:29.816088+00:00",
-  "total": 13,
+  "actualizado": "2026-12-23T01:17:06.184477+00:00",
+  "total": 12,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,14 +102,6 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Mackalister Silva se despide de Millonarios: el club confirma que el capitán no va más con los embajadores y le agradece su entrega por la camiseta",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/mackalister-silva-se-despide-de-millonarios-el-club-confirma-que-el-capitan-no-va-mas-con-los-embajadores-y-le-agradece-su-entrega-por-la-camiseta-3611238",
-      "resumen": "El club compartió un video de despedida. Fin del ciclo de un referente de los embajadores.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
