@@ -1,16 +1,13 @@
 {
-  "actualizado": "2026-12-23T21:16:23.147419+00:00",
-  "total": 14,
-  "errores": [],
-  "noticias": [
+  "actualizado": "2026-12-24T01:50:42.582587+00:00",
+  "total": 13,
+  "errores": [
     {
-      "titulo": "Falcao se despidió de Mackalister Silva tras su salida de Millonarios con emotivo mensaje",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17669820/falcao-mensaje-despedida-mackalister-silva-millonarios",
-      "resumen": "El delantero colombiano reaccionó a la salida del mediocampista de Millonarios.",
-      "fecha": "2026-12-23T01:00:15+00:00",
       "fuente": "ESPN Colombia",
-      "club": false
-    },
+      "error": "ParseError: no element found: line 1, column 0"
+    }
+  ],
+  "noticias": [
     {
       "titulo": "¡GRACIAS, CAP1T4N!",
       "url": "https://millonarios.com.co/gracias-cap1t4n/",
