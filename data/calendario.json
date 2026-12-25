@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-12-25T08:55:07.064063+00:00",
+  "actualizado": "2026-12-25T16:29:28.410507+00:00",
   "proximos": [
     {
-      "id": "2635849",
-      "fecha": "2026-12-09T01:15:00Z",
-      "fecha_local": "2026-12-08",
-      "hora_local": "20:15",
-      "local": "Millonarios",
-      "visitante": "Deportivo Cali",
-      "estadio": "Estadio El Campín",
+      "id": "2661526",
+      "fecha": "2027-01-23T21:00:00Z",
+      "fecha_local": "2027-01-23",
+      "hora_local": "16:00",
+      "local": "Once Caldas",
+      "visitante": "Millonarios",
+      "estadio": "Estadio Palogrande",
       "liga": "Liga BetPlay",
-      "jornada": "Fecha 6",
+      "jornada": "Fecha 1",
       "estado": "programado",
-      "espn_id": "401937812",
-      "hora_confirmada": true,
+      "espn_id": null,
+      "hora_confirmada": false,
       "fuente": {
         "nombre": "TheSportsDB",
-        "url": "https://www.thesportsdb.com/event/2635849"
+        "url": "https://www.thesportsdb.com/event/2661526"
       }
     }
   ],

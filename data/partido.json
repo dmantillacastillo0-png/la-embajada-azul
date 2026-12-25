@@ -1,24 +1,24 @@
 {
-  "id": "2635849",
-  "local": "Millonarios",
-  "visitante": "Deportivo Cali",
-  "fecha": "2026-12-08",
-  "hora_local": "20:15",
+  "id": "2661526",
+  "local": "Once Caldas",
+  "visitante": "Millonarios",
+  "fecha": "2027-01-23",
+  "hora_local": "16:00",
   "zona": "America/Bogota",
-  "hora_utc": "01:15",
-  "estadio": "Estadio El Campín",
+  "hora_utc": "21:00",
+  "estadio": "Estadio Palogrande",
   "liga": "Liga BetPlay",
-  "jornada": "Fecha 6",
-  "temporada": "2026-2027",
+  "jornada": "Fecha 1",
+  "temporada": "2027",
   "estado": "programado",
   "contexto": "Próximo partido de Millonarios en la Liga BetPlay. Horario y sede según TheSportsDB; pueden cambiar.",
   "fuentes": [
     {
       "nombre": "TheSportsDB",
-      "url": "https://www.thesportsdb.com/event/2635849"
+      "url": "https://www.thesportsdb.com/event/2661526"
     }
   ],
-  "espn_id": "401937812",
+  "espn_id": "401949726",
   "hora_confirmada": true,
-  "actualizado": "2026-12-09T17:50:56.558863+00:00"
+  "actualizado": "2026-12-25T16:29:27.519698+00:00"
 }
