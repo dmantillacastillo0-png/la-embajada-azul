@@ -1,13 +1,24 @@
 {
-  "actualizado": "2026-12-26T08:33:00.300907+00:00",
-  "total": 12,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "actualizado": "2026-12-26T15:15:01.115529+00:00",
+  "total": 14,
+  "errores": [],
   "noticias": [
+    {
+      "titulo": "Entre lágrimas, Mackalister Silva se despidió de Millonarios",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17672288/mackalister-silva-despedida-millonarios-mensaje",
+      "resumen": "Mackalister recordó sus 21 años ligados a Millonarios y dejó un mensaje de liderazgo, agradecimiento y sentimiento para quienes continúan defendiendo la camiseta azul.",
+      "fecha": "2026-12-24T00:09:45+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Falcao se despidió de Mackalister Silva tras su salida de Millonarios con emotivo mensaje",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17669820/falcao-mensaje-despedida-mackalister-silva-millonarios",
+      "resumen": "El delantero colombiano reaccionó a la salida del mediocampista de Millonarios.",
+      "fecha": "2026-12-24T00:09:45+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
     {
       "titulo": "¡GRACIAS, CAP1T4N!",
       "url": "https://millonarios.com.co/gracias-cap1t4n/",
