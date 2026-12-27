@@ -1,24 +1,13 @@
 {
-  "actualizado": "2026-12-27T10:06:10.032477+00:00",
-  "total": 15,
-  "errores": [],
+  "actualizado": "2026-12-27T16:57:10.645982+00:00",
+  "total": 12,
+  "errores": [
+    {
+      "fuente": "ESPN Colombia",
+      "error": "ParseError: no element found: line 1, column 0"
+    }
+  ],
   "noticias": [
-    {
-      "titulo": "Entre lágrimas, Mackalister Silva se despidió de Millonarios",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17672288/mackalister-silva-despedida-millonarios-mensaje",
-      "resumen": "Mackalister recordó sus 21 años ligados a Millonarios y dejó un mensaje de liderazgo, agradecimiento y sentimiento para quienes continúan defendiendo la camiseta azul.",
-      "fecha": "2026-12-24T00:09:45+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Falcao se despidió de Mackalister Silva tras su salida de Millonarios con emotivo mensaje",
-      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17669820/falcao-mensaje-despedida-mackalister-silva-millonarios",
-      "resumen": "El delantero colombiano reaccionó a la salida del mediocampista de Millonarios.",
-      "fecha": "2026-12-24T00:09:45+00:00",
-      "fuente": "ESPN Colombia",
-      "club": false
-    },
     {
       "titulo": "¡GRACIAS, CAP1T4N!",
       "url": "https://millonarios.com.co/gracias-cap1t4n/",
@@ -113,14 +102,6 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
-      "club": false
-    },
-    {
-      "titulo": "Atlético Nacional vs. Olimpia: un amistoso con sabor a final de Libertadores de 1989 en Bogotá",
-      "url": "https://www.eltiempo.com/deportes/futbol-internacional/atletico-nacional-vs-olimpia-un-amistoso-con-sabor-a-final-de-libertadores-de-1989-en-bogota-3612033",
-      "resumen": "El equipo verdolaga enfrentará al vigente campeón paraguayo el miércoles 20 de enero en El Campín, en su pretemporada de 2027.",
-      "fecha": null,
-      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
