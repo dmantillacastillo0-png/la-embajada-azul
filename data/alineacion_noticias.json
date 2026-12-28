@@ -1,23 +1,6 @@
 {
-  "actualizado": "2026-12-28T09:41:56.709226+00:00",
+  "actualizado": "2026-12-28T20:46:30.481148+00:00",
   "revisadas": 14,
-  "senales": [
-    {
-      "nombre": "Rodrigo Ureña",
-      "tipo": "Duda",
-      "detalle": "Millonarios sigue sin confirmar a Rodrigo Contreras y desde Perú revelan que podrían arrebatárselo",
-      "fuente": "El Tiempo · Deportes",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-sigue-sin-confirmar-a-rodrigo-contreras-y-desde-peru-revelan-que-podrian-arrebatarselo-3612169",
-      "fecha": null
-    },
-    {
-      "nombre": "Rodrigo Contreras",
-      "tipo": "Duda",
-      "detalle": "Millonarios sigue sin confirmar a Rodrigo Contreras y desde Perú revelan que podrían arrebatárselo",
-      "fuente": "El Tiempo · Deportes",
-      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-sigue-sin-confirmar-a-rodrigo-contreras-y-desde-peru-revelan-que-podrian-arrebatarselo-3612169",
-      "fecha": null
-    }
-  ],
+  "senales": [],
   "titulares": []
 }
