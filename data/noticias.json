@@ -1,13 +1,24 @@
 {
-  "actualizado": "2026-12-27T21:24:35.090374+00:00",
-  "total": 12,
-  "errores": [
-    {
-      "fuente": "ESPN Colombia",
-      "error": "ParseError: no element found: line 1, column 0"
-    }
-  ],
+  "actualizado": "2026-12-28T01:39:49.829771+00:00",
+  "total": 16,
+  "errores": [],
   "noticias": [
+    {
+      "titulo": "Entre lágrimas, Mackalister Silva se despidió de Millonarios",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17672288/mackalister-silva-despedida-millonarios-mensaje",
+      "resumen": "Mackalister recordó sus 21 años ligados a Millonarios y dejó un mensaje de liderazgo, agradecimiento y sentimiento para quienes continúan defendiendo la camiseta azul.",
+      "fecha": "2026-12-24T00:09:45+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Falcao se despidió de Mackalister Silva tras su salida de Millonarios con emotivo mensaje",
+      "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17669820/falcao-mensaje-despedida-mackalister-silva-millonarios",
+      "resumen": "El delantero colombiano reaccionó a la salida del mediocampista de Millonarios.",
+      "fecha": "2026-12-24T00:09:45+00:00",
+      "fuente": "ESPN Colombia",
+      "club": false
+    },
     {
       "titulo": "¡GRACIAS, CAP1T4N!",
       "url": "https://millonarios.com.co/gracias-cap1t4n/",
@@ -102,6 +113,22 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios sigue sin confirmar a Rodrigo Contreras y desde Perú revelan que podrían arrebatárselo",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-sigue-sin-confirmar-a-rodrigo-contreras-y-desde-peru-revelan-que-podrian-arrebatarselo-3612169",
+      "resumen": "El goleador argentino tuvo un buen año y se ganó la compra de sus derechos, pero Fabián Bustos podría jugar una carta clave.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios alista su nómina para 2027: Sebastián Valencia está en la mira de dos equipos colombianos",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-alista-su-nomina-para-2027-sebastian-valencia-esta-en-la-mira-de-dos-equipos-colombianos-3612148",
+      "resumen": "El lateral izquierdo aparece en el radar de Medellín y Bucaramanga, mientras el equipo azul confirma salidas y ajusta su plantilla.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
