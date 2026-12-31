@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T10:38:30.719980+00:00",
-  "total": 12,
+  "actualizado": "2026-12-31T18:38:20.479567+00:00",
+  "total": 13,
   "errores": [
     {
       "fuente": "ESPN Colombia",
@@ -102,6 +102,14 @@
       "resumen": "Un penalti anotado por Del Valle para los visitantes deja la elimatoria abierta.",
       "fecha": "2017-06-01T10:48:00+00:00",
       "fuente": "Marca Colombia",
+      "club": false
+    },
+    {
+      "titulo": "Millonarios configura la plantilla del 2027 y tendría atado el fichaje de Matías Palavecino: detalles de la operación",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-configura-la-plantilla-del-2027-y-tendria-atado-el-fichaje-de-matias-palavecino-detalles-de-la-operacion-3612970",
+      "resumen": "El argentino estaría a pequeños detalles de ser nuevo jugador de Millonarios y llegaría desde la Universidad de Chile.",
+      "fecha": null,
+      "fuente": "El Tiempo · Deportes",
       "club": false
     }
   ]
